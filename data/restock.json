@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-12-01",
  "items": [
   {
    "name": "Rice vinegar (unseasoned)",
@@ -14,6 +14,11 @@
   {
    "name": "Granola",
    "qty": "1 bag",
+   "store": "Walmart"
+  },
+  {
+   "name": "Ziploc bags (zipper storage bags)",
+   "qty": "1 box",
    "store": "Walmart"
   }
  ]
