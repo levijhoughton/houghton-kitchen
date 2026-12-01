@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "items": [
   {
    "name": "Street corn salad with sautéed chicken breasts and rice",
@@ -10,6 +10,11 @@
    "name": "Recipe inspiration: Adam Wolfe Fitness channel",
    "note": "Standing source, not a single dish: draw menu ideas from Adam Wolfe Fitness recipes when building options. Keep this item; don't remove it when a week is planned.",
    "added": "2026-11-29"
+  },
+  {
+   "name": "Use up the beef on hand: 2 sirloin steaks, 1 chuck roast, 1 Costco pack of thinly sliced beef",
+   "note": "All in freezer.json. Work in 1 to 2 red-meat meals per week until they're gone; no need to start the week of Dec 1. Ground beef and chicken are also on hand. Keep this item until all three are used, then remove it.",
+   "added": "2026-12-01"
   }
  ]
 }

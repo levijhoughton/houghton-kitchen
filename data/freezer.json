@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-12-01",
  "items": [
   {
    "name": "Chicken breasts",
@@ -23,11 +23,16 @@
   },
   {
    "name": "Sirloin steaks",
-   "amount": "3"
+   "amount": "2"
   },
   {
    "name": "Beef chuck roast",
-   "amount": "check"
+   "amount": "1"
+  },
+  {
+   "name": "Thinly sliced beef, Costco pack",
+   "amount": "1 full pack",
+   "note": "Probably ribeye, possibly sirloin."
   },
   {
    "name": "Pork butt, raw",
