@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "items": [
   {
    "name": "Rice vinegar (unseasoned)",
@@ -20,6 +20,12 @@
    "name": "Ziploc bags (zipper storage bags)",
    "qty": "1 box",
    "store": "Walmart"
+  },
+  {
+   "name": "Treats to hand out individually (shelf-stable, no refrigeration)",
+   "qty": "Enough for 7",
+   "store": "Costco",
+   "note": "Include at least 1 that's gluten-free, dairy-free and egg-free: a separate item, or pick one treat that's all three for everyone"
   }
  ]
 }
