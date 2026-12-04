@@ -82,7 +82,8 @@ data/
 
 Writing rules:
 - **Every step carries its own amounts in `**bold**`**, so the cook never has to scroll back. The servings adjuster rescales only the bold parts of steps, and whole ingredient lines.
-- **Keep non-quantities out of bold, or write them so the scaler skips them.** The scaler leaves alone temperatures (°F), times (min, hr), sizes (-inch, -qt), can sizes after `×` (`4 × 15 oz`) and anything in parentheses. Targets that shouldn't scale, like "family gets ~6 cups", go in plain text.
+- **Keep non-quantities out of bold, or write them so the scaler skips them.** The scaler leaves alone temperatures (°F), times (min, hr), sizes (-inch, -qt), hyphenated package sizes (`15-oz can`, `2-lb bag`), pan dimensions (`9x13`, `9 × 13`), can sizes after `×` (`4 × 15 oz`) and anything in parentheses. Targets that shouldn't scale, like "family gets ~6 cups", go in plain text.
+- When scaling makes an amount go from 1 to more (or back), the unit or noun right after it changes to match ("1 cup" → "2 cups", "3 eggs" → "1 egg"). This only covers the common words listed as `NOUNS` in `index.html`; any other word is left as written.
 - Steps run in real cooking order. For stir-fries, prep everything first. For sheet-pan and simmer recipes, prep happens during the oven or simmer time.
 - `timerMin` adds a one-tap timer to that step.
 - `macros` are rough per-portion estimates; say so in `note`.

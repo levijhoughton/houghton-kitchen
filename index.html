@@ -392,7 +392,8 @@ function near1(f){ return Math.abs(f-1)<1e-9; }
 var FR={"½":.5,"¼":.25,"¾":.75,"⅓":1/3,"⅔":2/3,"⅛":.125};
 var NUM="(\\d+ \\d\\/\\d|\\d+[½¼¾⅓⅔⅛]|\\d+\\/\\d+|\\d+(?:\\.\\d+)?|[½¼¾⅓⅔⅛])";
 var QRE=new RegExp(NUM+"(?:\\s?(–|-|to)\\s?"+NUM+")?","g");
-var SKIP_AFTER=/^\s?(°|-?min\b|minutes?\b|sec\b|seconds?\b|hrs?\b|hours?\b|-?inch|in\b|%|-qt|qt\b|-cup bowl|-quart|g protein|g fiber|kcal)/i;
+// Also skipped: hyphenated package sizes ("15-oz can", "2-lb bag") and pan dimensions ("9x13", "9 × 13").
+var SKIP_AFTER=/^\s?(°|-?min\b|minutes?\b|sec\b|seconds?\b|hrs?\b|hours?\b|-?inch|in\b|%|-qt|qt\b|-cup bowl|-quart|g protein|g fiber|kcal|-(oz|ounces?|lbs?|pounds?|g|grams?|ml|liters?|litres?)\b|\s?[x×]\s?\d)/i;
 var MEASURE=/^\s?(lbs?\b|pounds?\b|oz\b|ounces?\b|cups?\b|c\b|tbsp|tsp|tablespoons?\b|teaspoons?\b|g\b|kg\b|ml\b|l\b|liters?|qt|pints?|pinch|quarts?|gallons?|bunch|handful|dash)/i;
 function parseQ(t){
   t=t.trim(); var m;
@@ -417,15 +418,41 @@ function scaleText(str,f){
   // parentheticals are notes ("4 if pork is under 12 oz", "15 oz"), never scaled
   return String(str).split(/(\([^)]*\))/).map(function(part){ return part.charAt(0)==="(" ? part : scalePart(part,f); }).join("");
 }
+// Units and count nouns that follow an amount, so "1 cup" doubles to "2 cups" and "3 eggs" at 0.4× reads "1 egg".
+// Only words on this list change; anything else stays as written.
+var NOUNS=("cup cups|clove cloves|egg eggs|pound pounds|ounce ounces|can cans|tablespoon tablespoons|teaspoon teaspoons|scallion scallions|onion onions|"+
+  "lemon lemons|lime limes|slice slices|bunch bunches|package packages|carrot carrots|head heads|quart quarts|rib ribs|cube cubes|stick sticks|"+
+  "loaf loaves|drop drops|avocado avocados|cucumber cucumbers|tortilla tortillas|apple apples|strip strips|stalk stalks|bag bags|basket baskets|"+
+  "potato potatoes|tomato tomatoes|jar jars|piece pieces|sprig sprigs|leaf leaves|pint pints|gallon gallons|liter liters|breast breasts|thigh thighs|"+
+  "pepper peppers|jalapeño jalapeños|jalapeno jalapenos|banana bananas|shallot shallots|bottle bottles|box boxes|block blocks|brick bricks|bowl bowls").split("|");
+var SING={}, PLUR={};
+NOUNS.forEach(function(p){ var w=p.split(" "); PLUR[w[0]]=w[1]; SING[w[1]]=w[0]; });
+var ADJ="(?:large|medium|small|whole|heaping|big|thin|thick|fresh|ripe|level|extra-large|jumbo|bay)";
+var NOUN_AFTER=new RegExp("^(\\s?(?:"+ADJ+"\\s)?)([A-Za-zñÑ]+)","i");
+function inflect(w,plural){
+  var lw=w.toLowerCase(), x=plural?PLUR[lw]:SING[lw];
+  if(!x) return w;
+  return w.charAt(0)!==lw.charAt(0) ? x.charAt(0).toUpperCase()+x.slice(1) : x;
+}
+function isPlural(v){ return v>1+1e-9; }
 function scalePart(str,f){
-  return str.replace(QRE,function(m,a,sep,b,off,whole){
-    var before=whole.slice(Math.max(0,off-2),off), after=whole.slice(off+m.length,off+m.length+12);
-    if(/×\s?$/.test(before) || /[A-Za-z\/]$/.test(before)) return m;
-    if(SKIP_AFTER.test(after)) return m;
-    var thirds=/[⅓⅔]/.test(m), count=!MEASURE.test(after);
-    var x=niceQ(parseQ(a)*f,thirds,count);
-    return sep ? x+(sep==="to"?" to ":"–")+niceQ(parseQ(b)*f,thirds,count) : x;
-  });
+  var out="", last=0, m;
+  QRE.lastIndex=0;
+  while((m=QRE.exec(str))){
+    var off=m.index, a=m[1], sep=m[2], b=m[3];
+    var before=str.slice(Math.max(0,off-4),off), after=str.slice(off+m[0].length,off+m[0].length+12);
+    if(/×\s?$/.test(before) || /[A-Za-z\/]$/.test(before) || /\d\s?[x×]\s?$/.test(before)) continue;
+    if(SKIP_AFTER.test(after)) continue;
+    var thirds=/[⅓⅔]/.test(m[0]), count=!MEASURE.test(after);
+    var x=niceQ(parseQ(a)*f,thirds,count), y=sep?niceQ(parseQ(b)*f,thirds,count):null;
+    out+=str.slice(last,off)+(sep ? x+(sep==="to"?" to ":"–")+y : x);
+    last=off+m[0].length;
+    // Make the unit or noun right after the amount agree with the new number, when its plurality changed.
+    var oldPl=isPlural(parseQ(sep?b:a)), newPl=isPlural(parseQ(sep?y:x));
+    var nm=oldPl!==newPl && str.slice(last).match(NOUN_AFTER);
+    if(nm){ var w=inflect(nm[2],newPl); if(w!==nm[2]){ out+=nm[1]+w; last+=nm[0].length; QRE.lastIndex=last; } }
+  }
+  return out+str.slice(last);
 }
 function scaleMd(str,f){
   if(!f||near1(f)) return md(str);
@@ -454,7 +481,17 @@ window.addEventListener("online",function(){ S.offline=false; load(); });
 window.addEventListener("offline",function(){ S.offline=true; render(); });
 
 function plansSorted(){ return S.plans.slice().sort(function(a,b){ return (a.startDate||"").localeCompare(b.startDate||""); }); }
-function currentPlanId(){ var t=today(), ps=plansSorted(), cur=null; ps.forEach(function(p){ if((p.startDate||"")<=t) cur=p; }); return (cur||ps[0]||{}).id||null; }
+// A plan ends on its last night (or its start date if it has no nights).
+function planEnd(p){ var last=p.startDate||""; (p.nights||[]).forEach(function(n){ if(n.date&&n.date>last) last=n.date; }); return last; }
+// "now" while today falls inside the plan, "upcoming" before it starts, "past" after its last night.
+function planPhase(p){ var t=today(); return (p.startDate||"")>t ? "upcoming" : (planEnd(p)<t ? "past" : "now"); }
+// The plan to open on: the one covering today; between plans, the next one coming up; with nothing ahead, the last one made.
+function currentPlanId(){
+  var t=today(), ps=plansSorted(), cur=null, next=null;
+  ps.forEach(function(p){ if((p.startDate||"")<=t) cur=p; else if(!next) next=p; });
+  if(cur && planEnd(cur)<t && next) cur=next;
+  return (cur||ps[0]||{}).id||null;
+}
 function planById(id){ for(var i=0;i<S.plans.length;i++){ if(S.plans[i].id===id) return S.plans[i]; } return null; }
 function selPlan(){ return planById(S.planId)||planById(currentPlanId()); }
 
@@ -493,8 +530,10 @@ function standalone(){ return window.navigator.standalone || (window.matchMedia&
 function renderWeek(){
   var p=selPlan();
   if(!p){ view.innerHTML='<div class="sec"><h1>This week</h1><div class="empty">No meal plan yet.<br>Once a week&rsquo;s menu is picked, it shows up here with its recipes and grocery list.</div></div>'+footer(); return; }
-  var t=today(), tm=addDays(t,1), isCurrent=(p.id===currentPlanId()), h=[];
-  h.push('<div class="weekhead"><div class="t"><div class="eyebrow">'+(isCurrent?'This week':'Week of '+esc(nice(p.startDate)))+'</div><h1>'+esc(p.label||nice(p.startDate))+'</h1></div>'+weekNav(p)+'</div>');
+  var t=today(), tm=addDays(t,1), isCurrent=(p.id===currentPlanId()), phase=planPhase(p), h=[];
+  var eyebrow = phase==="now" ? 'This week' : (isCurrent&&phase==="upcoming" ? 'Coming up' : 'Week of '+esc(nice(p.startDate)));
+  h.push('<div class="weekhead"><div class="t"><div class="eyebrow">'+eyebrow+'</div><h1>'+esc(p.label||nice(p.startDate))+'</h1></div>'+weekNav(p)+'</div>');
+  if(isCurrent && phase==="past") h.push('<div class="empty">No plan for this week yet.<br>The last planned week is below.</div>');
 
   var tonight=isCurrent?nightOn(t):null, tmr=isCurrent?nightOn(tm):null;
   if(tonight){
@@ -545,6 +584,19 @@ rems+'</div>'+right+'</'+tag+'>');
 /* ================= groceries ================= */
 /* running restock list: things to pick up on the next shop, shown above the week's list */
 function restockItems(){ return (S.restock&&S.restock.items)||[]; }
+// Restock ticks are saved by item name with the time they were ticked, not by position: the list is emptied and refilled
+// every week, and a tick saved by position landed on whatever new item took that slot (and dropped it from "Copy what's left").
+// Ticks for items no longer on the list are dropped, and any tick older than two weeks is treated as from an earlier shop.
+var RESTOCK_TTL=14*864e5;
+function restockKey(it){ return norm(it.name); }
+function restockGot(){
+  var saved=store("restockGot")||{}, keep={}, now=Date.now(), live={}, changed=false;
+  restockItems().forEach(function(it){ live[restockKey(it)]=1; });
+  Object.keys(saved).forEach(function(k){ if(live[k] && now-saved[k]<RESTOCK_TTL) keep[k]=saved[k]; else changed=true; });
+  if(changed) store("restockGot",keep);
+  var got={}; restockItems().forEach(function(it,i){ if(keep[restockKey(it)]) got[i]=true; });
+  return {got:got, raw:keep};
+}
 function restockSection(rgot){
   var items=restockItems(); if(!items.length) return '';
   var h=['<section class="gstore"><h3>Restock<span class="c">'+items.filter(function(_,i){return rgot[i];}).length+'/'+items.length+'</span></h3>'+
@@ -558,17 +610,43 @@ function restockSection(rgot){
   h.push('</div></section>');
   return h.join("");
 }
-function bindRestock(rgot){
-  $$(".rcheck",view).forEach(function(c){ c.addEventListener("change",function(){ rgot[c.dataset.i]=c.checked; store("restock",rgot); var y=window.scrollY; renderGroceries(); window.scrollTo(0,y); }); });
+function bindRestock(R){
+  $$(".rcheck",view).forEach(function(c){ c.addEventListener("change",function(){
+    var it=restockItems()[+c.dataset.i]; if(!it) return;
+    var k=restockKey(it); if(c.checked) R.raw[k]=Date.now(); else delete R.raw[k];
+    store("restockGot",R.raw); var y=window.scrollY; renderGroceries(); window.scrollTo(0,y);
+  }); });
+}
+// Week grocery ticks are saved by store, aisle and item name, so editing a plan mid-shop doesn't move ticks onto other items.
+// Older copies saved them by position ("0.1.2", "p.3"); those are read once and converted.
+function groceryKeys(g){
+  var keys={}, seen={};
+  function uniq(k){ var n=seen[k]=(seen[k]||0)+1; return n>1?k+"#"+n:k; }
+  (g.stores||[]).forEach(function(s,si){ (s.groups||[]).forEach(function(gr,gi){ (gr.items||[]).forEach(function(it,ii){ keys[si+"."+gi+"."+ii]=uniq(norm(s.name)+"|"+norm(gr.name)+"|"+norm(it.name)); }); }); });
+  (g.pantry||[]).forEach(function(it,ii){ keys["p."+ii]=uniq("pantry|"+norm(it.name)); });
+  return keys;
+}
+function groceryGot(key,keys){
+  var saved=store(key)||{}, got={}, changed=false;
+  Object.keys(saved).forEach(function(k){
+    if(!saved[k]) return;
+    if(/^(\d+\.\d+\.\d+|p\.\d+)$/.test(k)){ changed=true; if(keys[k]) got[keys[k]]=true; }
+    else got[k]=true;
+  });
+  if(changed) store(key,got);
+  return got;
 }
 function renderGroceries(){
-  var p=selPlan(), h=[], rgot=store("restock")||{};
+  var p=selPlan(), h=[], R=restockGot(), rgot=R.got;
+  store("restock",null); // old position-based restock ticks; see restockGot()
   var showRestock = !p || p.id===currentPlanId() || (p.startDate||"")>today();
   h.push('<div class="weekhead"><div class="t"><div class="eyebrow">Groceries</div><h1>'+esc(p?(p.label||nice(p.startDate)):"Groceries")+'</h1></div>'+(p?weekNav(p):'')+'</div>');
   if(!p||!p.grocery||!(p.grocery.stores||[]).length){
-    h.push((showRestock?restockSection(rgot):'')+'<div class="empty">No grocery list for this week yet.</div>'+footer()); view.innerHTML=h.join(""); if(p) bindWeekNav(p); bindRestock(rgot); return;
+    h.push((showRestock?restockSection(rgot):'')+'<div class="empty">No grocery list for this week yet.</div>'+footer()); view.innerHTML=h.join(""); if(p) bindWeekNav(p); bindRestock(R); return;
   }
-  var key="groc:"+p.id, got=store(key)||{}, total=0, done=0, g=p.grocery;
+  var key="groc:"+p.id, g=p.grocery, K=groceryKeys(g), G=groceryGot(key,K), total=0, done=0;
+  // got: the same ticks looked up by position, which is how the rows below are drawn
+  var got={}; Object.keys(K).forEach(function(pos){ if(G[K[pos]]) got[pos]=true; });
   g.stores.forEach(function(s,si){ (s.groups||[]).forEach(function(gr,gi){ (gr.items||[]).forEach(function(it,ii){ total++; if(got[si+"."+gi+"."+ii]) done++; }); }); });
   h.push('<div class="sec"><div class="progress" aria-hidden="true"><span style="width:'+(total?Math.round(done/total*100):0)+'%"></span></div>'+
     '<div class="gbar"><span class="muted gcount">'+done+' of '+total+' in the cart</span>'+
@@ -597,8 +675,8 @@ function renderGroceries(){
   }
   h.push(footer());
   view.innerHTML=h.join("");
-  bindWeekNav(p); bindRestock(rgot);
-  $$(".gitem .check:not(.rcheck)",view).forEach(function(c){ c.addEventListener("change",function(){ got[c.dataset.k]=c.checked; store(key,got); var y=window.scrollY; renderGroceries(); window.scrollTo(0,y); }); });
+  bindWeekNav(p); bindRestock(R);
+  $$(".gitem .check:not(.rcheck)",view).forEach(function(c){ c.addEventListener("change",function(){ var nk=K[c.dataset.k]; if(c.checked) G[nk]=true; else delete G[nk]; store(key,G); var y=window.scrollY; renderGroceries(); window.scrollTo(0,y); }); });
   $("#gcopy").onclick=function(){
     var lines=[];
     if(showRestock){ var rl=restockItems().filter(function(_,i){ return !rgot[i]; }).map(function(it){ return "- "+it.name+(it.qty?" ("+it.qty+")":""); }); if(rl.length){ lines.push("Restock:"); lines=lines.concat(rl); lines.push(""); } }
@@ -869,8 +947,14 @@ function renderContents(){
 }
 
 /* ================= recipe ================= */
+// Ingredient ticks are for one cooking session: they clear 12 hours after the last tick, so the next time the recipe
+// comes round it starts unticked. They're saved by ingredient text, so editing the recipe doesn't move them.
+var ING_TTL=12*36e5;
+function ingKey(r,gi,ii){ var g=(r.ingredients||[])[gi]; return gi+"|"+norm(g&&(g.items||[])[ii]); }
+function ingLoad(r){ var s=store("ing:"+r.id); return (s&&s.at&&s.k&&Date.now()-s.at<ING_TTL)?s.k:{}; }
+function ingSave(r,k){ store("ing:"+r.id, Object.keys(k).length?{at:Date.now(),k:k}:null); }
 function renderRecipe(r){
-  var checks=store("ing:"+r.id)||{}, h=[], t=today(), eb;
+  var checks=ingLoad(r), h=[], t=today(), eb;
   var f=servFactor(r), base=+r.servings||0, want=Math.round(base*f), scaled=!near1(f);
   var upcoming=null; S.plans.forEach(function(p){ (p.nights||[]).forEach(function(n){ if(n.recipeId===r.id && n.date>=t && (!upcoming||n.date<upcoming)) upcoming=n.date; }); });
   h.push('<button class="back" id="back">&lsaquo; Back</button>');
@@ -901,10 +985,10 @@ function renderRecipe(r){
   h.push('<button class="btn primary block" id="start">'+(saved?'Pick up at step '+(saved+1)+' &rarr;':'Start cooking &rarr;')+'</button>');
   if((r.before||[]).length){ h.push('<div class="before"><strong>Before you start</strong><ul>'+r.before.map(function(x){return '<li>'+scaleMd(x,f)+'</li>';}).join("")+'</ul></div>'); }
   if(r.notes){ h.push('<p class="notes">'+md(r.notes)+'</p>'); }
-  h.push('<section class="sec"><div class="sec-h"><h2>Ingredients</h2>'+(Object.keys(checks).some(function(k){return checks[k];})?'<button class="back aside" id="unchk" style="font-size:14px">Uncheck all</button>':'')+'</div><div>');
+  h.push('<section class="sec"><div class="sec-h"><h2>Ingredients</h2>'+(Object.keys(checks).length?'<button class="back aside" id="unchk" style="font-size:14px">Uncheck all</button>':'')+'</div><div>');
   (r.ingredients||[]).forEach(function(g,gi){
     h.push('<div class="ing-group">'+(g.group?'<h3>'+esc(g.group)+'</h3>':''));
-    (g.items||[]).forEach(function(it,ii){ var k=gi+"-"+ii; h.push('<label class="ing"><input type="checkbox" class="check" id="i-'+k+'" data-k="'+k+'"'+(checks[k]?' checked':'')+'><span>'+md(scaleText(it,f))+'</span></label>'); });
+    (g.items||[]).forEach(function(it,ii){ var k=gi+"-"+ii; h.push('<label class="ing"><input type="checkbox" class="check" id="i-'+k+'" data-k="'+k+'"'+(checks[ingKey(r,gi,ii)]?' checked':'')+'><span>'+md(scaleText(it,f))+'</span></label>'); });
     h.push('</div>');
   });
   h.push('</div></section><section class="sec"><h2>Steps</h2><ol class="steps">');
@@ -918,7 +1002,7 @@ function renderRecipe(r){
 
   $("#back").onclick=function(){ if(history.length>1) history.back(); else go("recipes"); };
   $("#start").onclick=function(){ openCook(r); };
-  $$(".ing .check",view).forEach(function(c){ c.addEventListener("change",function(){ checks[c.dataset.k]=c.checked; store("ing:"+r.id,checks); }); });
+  $$(".ing .check",view).forEach(function(c){ c.addEventListener("change",function(){ var pos=c.dataset.k.split("-"), nk=ingKey(r,+pos[0],+pos[1]); if(c.checked) checks[nk]=true; else delete checks[nk]; ingSave(r,checks); }); });
   var u=$("#unchk"); if(u) u.onclick=function(){ store("ing:"+r.id,null); renderRecipe(r); };
   $$("[data-t]",view).forEach(function(b){ b.onclick=function(){ var s=r.steps[+b.dataset.t]; addTimer(s.title,s.timerMin); }; });
   var keep=function(fn){ return function(){ var y=window.scrollY; fn(); renderRecipe(r); window.scrollTo(0,y); }; };
@@ -947,17 +1031,24 @@ function drawTimers(){
   var now=Date.now();
   timers.forEach(function(t){ if(t.end<=now && (!t.lastBeep || now-t.lastBeep>5000)){ beep(); t.lastBeep=now; } });
   if(!timers.length && tick){ clearInterval(tick); tick=null; }
-  var html=timers.map(function(t){
-    var ring=t.end<=now;
-    return '<div class="timer'+(ring?' ring':'')+'" role="timer"><span class="lb">'+esc(t.label)+'</span><span class="left">'+(ring?'Done!':fmt(t.end-now))+'</span>'+
-      (ring?'':'<button data-add="'+t.id+'" aria-label="Add one minute">+1</button>')+'<button data-stop="'+t.id+'" aria-label="'+(ring?'Dismiss timer':'Cancel timer')+'">'+(ring?'OK':'&times;')+'</button></div>';
-  }).join("");
   var tray=cookEl.hidden?$("#tray"):$("#ctray"), other=cookEl.hidden?$("#ctray"):$("#tray");
-  if(other) other.innerHTML="";
+  if(other && other.dataset.sig){ other.innerHTML=""; other.dataset.sig=""; }
   if(tray){
-    tray.innerHTML=html;
-    $$("[data-stop]",tray).forEach(function(b){ b.onclick=function(){ timers=timers.filter(function(t){ return t.id!==b.dataset.stop; }); saveTimers(); drawTimers(); }; });
-    $$("[data-add]",tray).forEach(function(b){ b.onclick=function(){ timers.forEach(function(t){ if(t.id===b.dataset.add) t.end+=60000; }); saveTimers(); drawTimers(); }; });
+    // Rebuild the buttons only when a timer is added, removed or goes off; every other tick just updates the countdown text.
+    // Replacing the buttons twice a second swallowed taps that straddled a redraw.
+    var sig=timers.map(function(t){ return t.id+(t.end<=now?":ring":""); }).join("|")||"none";
+    if(tray.dataset.sig!==sig){
+      tray.innerHTML=timers.map(function(t){
+        var ring=t.end<=now;
+        return '<div class="timer'+(ring?' ring':'')+'" role="timer"><span class="lb">'+esc(t.label)+'</span><span class="left" data-left="'+t.id+'">'+(ring?'Done!':fmt(t.end-now))+'</span>'+
+          (ring?'':'<button data-add="'+t.id+'" aria-label="Add one minute">+1</button>')+'<button data-stop="'+t.id+'" aria-label="'+(ring?'Dismiss timer':'Cancel timer')+'">'+(ring?'OK':'&times;')+'</button></div>';
+      }).join("");
+      tray.dataset.sig=sig;
+      $$("[data-stop]",tray).forEach(function(b){ b.onclick=function(){ timers=timers.filter(function(t){ return t.id!==b.dataset.stop; }); saveTimers(); drawTimers(); }; });
+      $$("[data-add]",tray).forEach(function(b){ b.onclick=function(){ timers.forEach(function(t){ if(t.id===b.dataset.add) t.end+=60000; }); saveTimers(); drawTimers(); }; });
+    } else {
+      timers.forEach(function(t){ var el=tray.querySelector('[data-left="'+t.id+'"]'); if(el && t.end>now){ var s=fmt(t.end-now); if(el.textContent!==s) el.textContent=s; } });
+    }
   }
   document.title = timers.some(function(t){ return t.end<=now; }) ? "⏰ Timer done · Houghton Kitchen" : "Houghton Kitchen";
 }
