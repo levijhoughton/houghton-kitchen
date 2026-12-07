@@ -24,7 +24,7 @@
    "recipeId": "lighter-zuppa-toscana",
    "title": "Lighter zuppa toscana",
    "sizing": "2 + 3 lunches",
-   "leftovers": "lunches Thu–Sat"
+   "leftovers": "dinner Fri + 1 lunch"
   },
   {
    "date": "2026-12-10",
@@ -37,10 +37,10 @@
   {
    "date": "2026-12-11",
    "day": "Fri",
-   "recipeId": "egg-roll-bowls",
-   "title": "Egg roll bowls",
-   "sizing": "2 + 3 lunches",
-   "leftovers": "lunches Sat–Mon"
+   "recipeId": null,
+   "title": "Leftovers",
+   "sizing": "2",
+   "leftovers": ""
   },
   {
    "date": "2026-12-12",
@@ -140,9 +140,9 @@
         "qty": "2 bunches",
         "for": [
          "Tue",
-         "Fri",
          "Sat"
-        ]
+        ],
+        "note": "Need 8 scallions."
        },
        {
         "name": "Garlic",
@@ -151,10 +151,9 @@
          "Mon",
          "Tue",
          "Wed",
-         "Fri",
          "Sun"
         ],
-        "note": "Need 18 cloves."
+        "note": "Need 14 cloves."
        },
        {
         "name": "Baby potatoes",
@@ -178,27 +177,6 @@
          "Sun"
         ],
         "note": "Need 3, beyond the 2 for Monday. Skip if you have 5."
-       },
-       {
-        "name": "Coleslaw mix, plain",
-        "qty": "2 × 14 oz bags",
-        "for": [
-         "Fri"
-        ]
-       },
-       {
-        "name": "Matchstick carrots",
-        "qty": "1 × 10 oz bag",
-        "for": [
-         "Fri"
-        ]
-       },
-       {
-        "name": "Fresh ginger",
-        "qty": "2-inch knob",
-        "for": [
-         "Fri"
-        ]
        },
        {
         "name": "Red bell pepper",
@@ -236,19 +214,6 @@
         "for": [
          "Sun"
         ]
-       }
-      ]
-     },
-     {
-      "name": "Meat",
-      "items": [
-       {
-        "name": "Lean ground pork",
-        "qty": "2 lb",
-        "for": [
-         "Fri"
-        ],
-        "note": "Need 1¾ lb. Check the use-by date reaches Friday, or freeze it."
        }
       ]
      },
@@ -302,12 +267,11 @@
       "items": [
        {
         "name": "Shelled edamame",
-        "qty": "2 × 10–12 oz bags",
+        "qty": "1 × 10–12 oz bag",
         "for": [
-         "Tue",
-         "Fri"
+         "Tue"
         ],
-        "note": "Need 3 cups. Buy 1 if you still have a bag."
+        "note": "Need 1 cup. Skip if you still have a bag."
        },
        {
         "name": "Corn",
@@ -408,7 +372,6 @@
         "qty": "1 bottle (~12 oz)",
         "for": [
          "Tue",
-         "Fri",
          "Restock"
         ]
        },
@@ -416,7 +379,6 @@
         "name": "Honey",
         "qty": "1 bottle (~12 oz)",
         "for": [
-         "Fri",
          "Dec 15",
          "Restock"
         ]
@@ -488,7 +450,7 @@
    },
    {
     "name": "Low-sodium soy sauce",
-    "qty": "~6½ Tbsp"
+    "qty": "2½ Tbsp"
    },
    {
     "name": "Balsamic vinegar",
@@ -504,7 +466,7 @@
    },
    {
     "name": "Toasted sesame oil",
-    "qty": "1 Tbsp",
+    "qty": "1 tsp",
     "note": "Smell it; it goes rancid."
    },
    {
@@ -512,12 +474,8 @@
     "qty": "1 Tbsp"
    },
    {
-    "name": "Sriracha",
-    "qty": "1 tsp"
-   },
-   {
     "name": "Calrose rice",
-    "qty": "~4 cups dry"
+    "qty": "2¼ cups dry"
    },
    {
     "name": "Olive oil",
