@@ -87,12 +87,12 @@
    "what": "Thaw **5 hoagie rolls** on the counter."
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-07",
    "when": "Mon night",
    "what": "Move **1 package (1.7 lb) ground turkey** to the fridge for Wednesday."
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-10",
    "when": "Thu night",
    "what": "Move **1½ lb chicken breast** to the fridge for Saturday."
   },
@@ -145,15 +145,14 @@
         "note": "Need 8 scallions."
        },
        {
-        "name": "Garlic",
-        "qty": "2 heads",
+        "name": "Minced garlic, small jar",
+        "qty": "1 × 4–8 oz jar",
         "for": [
          "Mon",
-         "Tue",
          "Wed",
          "Sun"
         ],
-        "note": "Need 14 cloves."
+        "note": "Need 2 Tbsp."
        },
        {
         "name": "Baby potatoes",
@@ -301,13 +300,6 @@
       "name": "Pantry",
       "items": [
        {
-        "name": "Dried wheat noodles (lo mein, udon or knife-cut)",
-        "qty": "~13 oz",
-        "for": [
-         "Tue"
-        ]
-       },
-       {
         "name": "Low-sodium chicken broth",
         "qty": "2 × 32 oz cartons",
         "for": [
@@ -395,6 +387,23 @@
     ]
    },
    {
+    "name": "Trader Joe's",
+    "groups": [
+     {
+      "name": "Pantry",
+      "items": [
+       {
+        "name": "Squiggly Knife Cut Style Noodles",
+        "qty": "1 bag (4 bundles with sauce packets)",
+        "for": [
+         "Tue"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
     "name": "Costco",
     "groups": [
      {
@@ -450,7 +459,7 @@
    },
    {
     "name": "Low-sodium soy sauce",
-    "qty": "2½ Tbsp"
+    "qty": "2 Tbsp"
    },
    {
     "name": "Balsamic vinegar",
@@ -463,11 +472,6 @@
    {
     "name": "Cornstarch",
     "qty": "1½ Tbsp"
-   },
-   {
-    "name": "Toasted sesame oil",
-    "qty": "1 tsp",
-    "note": "Smell it; it goes rancid."
    },
    {
     "name": "Sesame seeds",

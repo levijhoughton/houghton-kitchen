@@ -12,16 +12,16 @@
  "equipment": "Large pot, 12-inch skillet, blender",
  "macros": {
   "basis": "per portion, 1 of 5",
-  "kcal": 620,
+  "kcal": 670,
   "protein": 50,
   "carbs": 77,
-  "fat": 11,
+  "fat": 17,
   "fiber": 7,
   "portion": "About 2½ cups total: 1¼ cups sauced noodles, ~3½ oz cooked beef, and 1 cup broccoli and edamame.",
-  "note": "Rough estimate from standard nutrition values for the listed amounts, not a lab number. Assumes 2% cottage cheese and refined wheat noodles; whole wheat noodles add ~3 g fiber."
+  "note": "Rough estimate from standard nutrition values for the listed amounts, not a lab number. Assumes 2% cottage cheese and Trader Joe's knife cut noodles with their sauce packets."
  },
  "before": [
-  "**1½ lb 96% lean ground beef** thawed in the fridge, if frozen."
+  "**1½ lb 93% lean ground beef** thawed in the fridge, if frozen."
  ],
  "notes": "The cottage cheese blends into a smooth, creamy, high-protein sauce. Toss it with the noodles off the heat: boiled, it can turn grainy. The noodle water stays unsalted because the gochujang and glaze carry plenty of salt. Let the beef sit undisturbed once the glaze goes in so it caramelizes into crispy bits.",
  "ingredients": [
@@ -36,20 +36,19 @@
   {
    "group": "Crispy beef",
    "items": [
-    "1½ lb 96% lean ground beef",
+    "1½ lb 93% lean ground beef",
     "1 tsp neutral oil",
     "2½ Tbsp maple syrup",
-    "1½ Tbsp low-sodium soy sauce",
+    "1 Tbsp low-sodium soy sauce",
     "1 Tbsp rice vinegar",
-    "1 tsp toasted sesame oil",
-    "2 cloves garlic",
+    "4 sauce packets from the noodles",
     "5 scallions, whites and greens separated"
    ]
   },
   {
    "group": "Noodles and vegetables",
    "items": [
-    "12½ oz dried wheat noodles (knife-cut, lo mein or udon; 360 g)",
+    "4 noodle bundles with sauce packets (1 bag Trader Joe's Squiggly Knife Cut Style Noodles)",
     "1 lb broccoli florets",
     "1 cup frozen shelled edamame",
     "1 Tbsp toasted sesame seeds"
@@ -63,16 +62,12 @@
   },
   {
    "title": "Prep while it heats",
-   "body": "Blend **1¼ cups cottage cheese + 5 Tbsp gochujang + 5 Tbsp water** until completely smooth; leave it in the blender. In a small bowl, mix the glaze: **2½ Tbsp maple syrup + 1½ Tbsp low-sodium soy sauce + 1 Tbsp rice vinegar + 1 tsp toasted sesame oil**, plus **2 cloves garlic**, minced. Slice **5 scallions**: whites into the glaze, greens set aside. Cut the **broccoli** bite-size if needed."
+   "body": "Blend **1¼ cups cottage cheese + 5 Tbsp gochujang + 5 Tbsp water** until completely smooth; leave it in the blender. In a small bowl, mix the glaze: **4 sauce packets + 2½ Tbsp maple syrup + 1 Tbsp low-sodium soy sauce + 1 Tbsp rice vinegar**. Slice **5 scallions**: whites into the glaze, greens set aside. Cut the **broccoli** bite-size if needed."
   },
   {
    "title": "Brown the beef",
-   "body": "Skillet over medium-high with **1 tsp neutral oil**. Press **1½ lb ground beef** into an even layer and leave it **4 min** to brown. Break it up and cook **2–3 min** more, until no pink remains.",
+   "body": "Skillet over medium-high with **1 tsp neutral oil**. Press **1½ lb ground beef** into an even layer and leave it **4 min** to brown. Break it up and cook **2–3 min** more, until no pink remains. Spoon off any pooled fat.",
    "timerMin": 4
-  },
-  {
-   "title": "Noodles in",
-   "body": "Add **12½ oz noodles** to the boiling water and set a timer for the package time."
   },
   {
    "title": "Glaze the beef",
@@ -80,9 +75,9 @@
    "timerMin": 3
   },
   {
-   "title": "Vegetables into the noodle pot",
-   "body": "With 3 min left on the noodles, add **1 lb broccoli**. With 1 min left, add **1 cup edamame**. Scoop out **¾ cup noodle water**, then drain everything together.",
-   "timerMin": 3
+   "title": "Noodles and vegetables",
+   "body": "Add **4 noodle bundles** to the boiling water; they take 4 min. After 1 min, add **1 lb broccoli**. After 3 min, add **1 cup edamame**. At 4 min, scoop out **¾ cup noodle water** and drain everything together.",
+   "timerMin": 4
   },
   {
    "title": "Toss off the heat",
