@@ -1,0 +1,88 @@
+{
+ "name": "Street Corn Salad with Chicken & Rice",
+ "cuisine": "Mexican-inspired",
+ "category": "Mains",
+ "protein": "Chicken & turkey",
+ "collection": "weekly",
+ "subtitle": "Charred corn with lime, cotija and yogurt dressing, chili-rubbed chicken",
+ "servings": 4,
+ "servingUnit": "portions",
+ "yields": "2 dinners + 2 lunches",
+ "time": "~30 min, ~25 hands-on",
+ "equipment": "12-inch skillet, rice cooker or pot, thermometer",
+ "macros": {
+  "basis": "per portion, 1 of 4",
+  "kcal": 660,
+  "protein": 52,
+  "carbs": 74,
+  "fat": 16,
+  "fiber": 7,
+  "portion": "About 5 oz cooked chicken, 1¾ cups corn salad and ¾ cup rice.",
+  "note": "Rough estimate from standard nutrition values for the listed amounts, not a lab number."
+ },
+ "before": [
+  "**1½ lb chicken breast** thawed in the fridge."
+ ],
+ "notes": "Char the corn first in a dry, hot skillet and leave it alone between stirs. The chicken then cooks in the same pan.",
+ "ingredients": [
+  {
+   "group": "Rice",
+   "items": [
+    "1 cup calrose rice, dry"
+   ]
+  },
+  {
+   "group": "Chicken",
+   "items": [
+    "1½ lb chicken breast",
+    "1 Tbsp neutral oil",
+    "2 tsp chili powder",
+    "1 tsp cumin",
+    "1 tsp smoked paprika",
+    "1 tsp garlic powder",
+    "1 tsp kosher salt"
+   ]
+  },
+  {
+   "group": "Street corn salad",
+   "items": [
+    "4 cups frozen corn",
+    "1 red bell pepper",
+    "1 pint grape tomatoes",
+    "3 scallions",
+    "½ cup plain nonfat Greek yogurt",
+    "2 Tbsp light mayonnaise",
+    "2 limes",
+    "½ cup crumbled cotija",
+    "½ tsp chili powder"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Rice on",
+   "body": "Rinse **1 cup rice** and start it. Thaw **4 cups corn** under warm water and drain it very well."
+  },
+  {
+   "title": "Prep",
+   "body": "Slice **1½ lb chicken breast** in half horizontally into thin cutlets; rub with **2 tsp chili powder, 1 tsp cumin, 1 tsp smoked paprika, 1 tsp garlic powder** and **1 tsp salt**. Wash the board and knife. Dice **1 red bell pepper**, halve **1 pint tomatoes**, slice **3 scallions**. In a big bowl, stir **½ cup yogurt, 2 Tbsp mayo, ½ tsp chili powder** and the juice of **1½ limes**."
+  },
+  {
+   "title": "Char the corn",
+   "body": "Skillet over high, dry. Add the corn and cook 6 min, stirring only every 2 min, until browned in spots. Spread on a plate to cool.",
+   "timerMin": 6
+  },
+  {
+   "title": "Cook the chicken",
+   "body": "Skillet to medium-high with **1 Tbsp oil**. Cook the chicken 4–5 min per side, to 165°F. Rest 5 min, then slice.",
+   "timerMin": 5
+  },
+  {
+   "title": "Toss the salad",
+   "body": "Into the dressing: corn, pepper, tomatoes, scallions and **½ cup cotija**. Serve over rice with the chicken and the remaining lime."
+  }
+ ],
+ "after": [
+  "Pack 2 lunches with the corn salad separate; it is best cold."
+ ]
+}

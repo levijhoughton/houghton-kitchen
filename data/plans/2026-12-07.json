@@ -1,0 +1,544 @@
+{
+ "label": "Dec 7–15",
+ "startDate": "2026-12-07",
+ "nights": [
+  {
+   "date": "2026-12-07",
+   "day": "Mon",
+   "recipeId": "philly-cheesesteaks",
+   "title": "Philly cheesesteaks with green beans",
+   "sizing": "2 + 3 lunches",
+   "leftovers": "lunches Tue–Wed"
+  },
+  {
+   "date": "2026-12-08",
+   "day": "Tue",
+   "recipeId": "creamy-gochujang-noodles-crispy-beef",
+   "title": "Creamy gochujang noodles with beef",
+   "sizing": "2 + 3 lunches",
+   "leftovers": "lunches Wed–Fri"
+  },
+  {
+   "date": "2026-12-09",
+   "day": "Wed",
+   "recipeId": "lighter-zuppa-toscana",
+   "title": "Lighter zuppa toscana",
+   "sizing": "2 + 3 lunches",
+   "leftovers": "lunches Thu–Sat"
+  },
+  {
+   "date": "2026-12-10",
+   "day": "Thu",
+   "recipeId": null,
+   "title": "No dinner planned",
+   "sizing": "",
+   "leftovers": ""
+  },
+  {
+   "date": "2026-12-11",
+   "day": "Fri",
+   "recipeId": "egg-roll-bowls",
+   "title": "Egg roll bowls",
+   "sizing": "2 + 3 lunches",
+   "leftovers": "lunches Sat–Mon"
+  },
+  {
+   "date": "2026-12-12",
+   "day": "Sat",
+   "recipeId": "street-corn-chicken-rice",
+   "title": "Street corn salad with chicken & rice",
+   "sizing": "2 + 2 lunches",
+   "leftovers": "lunches Mon–Tue"
+  },
+  {
+   "date": "2026-12-13",
+   "day": "Sun",
+   "recipeId": "oven-pot-roast",
+   "title": "Pot roast with potatoes, carrots & onions",
+   "sizing": "4 + 2 leftover portions",
+   "leftovers": "dinner Mon"
+  },
+  {
+   "date": "2026-12-14",
+   "day": "Mon",
+   "recipeId": null,
+   "title": "Leftover pot roast",
+   "sizing": "2",
+   "leftovers": ""
+  },
+  {
+   "date": "2026-12-15",
+   "day": "Tue",
+   "recipeId": "salsa-chicken-black-beans",
+   "title": "Slow cooker chipotle salsa chicken",
+   "sizing": "2 + 3 lunches",
+   "leftovers": "lunches Wed–Fri"
+  }
+ ],
+ "todo": [
+  {
+   "date": "2026-12-07",
+   "when": "Sun night",
+   "what": "Move **1½ lb ground beef** to the fridge for Tuesday."
+  },
+  {
+   "date": "2026-12-07",
+   "when": "Mon morning",
+   "what": "Thaw **5 hoagie rolls** on the counter."
+  },
+  {
+   "date": "2026-12-08",
+   "when": "Mon night",
+   "what": "Move **1 package (1.7 lb) ground turkey** to the fridge for Wednesday."
+  },
+  {
+   "date": "2026-12-11",
+   "when": "Thu night",
+   "what": "Move **1½ lb chicken breast** to the fridge for Saturday."
+  },
+  {
+   "date": "2026-12-11",
+   "when": "Fri morning",
+   "what": "Move the **chuck roast** to the fridge for Sunday."
+  },
+  {
+   "date": "2026-12-12",
+   "when": "By Saturday",
+   "what": "Make and freeze the **salsa chicken bag** (first step of its recipe)."
+  },
+  {
+   "date": "2026-12-13",
+   "when": "Sun morning",
+   "what": "Move the **salsa chicken bag** to the fridge, in a bowl, for Tuesday."
+  }
+ ],
+ "notes": [],
+ "grocery": {
+  "stores": [
+   {
+    "name": "Walmart pickup",
+    "groups": [
+     {
+      "name": "Produce",
+      "items": [
+       {
+        "name": "Green beans, fresh trimmed",
+        "qty": "2 × 12 oz bags",
+        "for": [
+         "Mon"
+        ]
+       },
+       {
+        "name": "Broccoli florets",
+        "qty": "1 lb",
+        "for": [
+         "Tue"
+        ]
+       },
+       {
+        "name": "Scallions",
+        "qty": "2 bunches",
+        "for": [
+         "Tue",
+         "Fri",
+         "Sat"
+        ]
+       },
+       {
+        "name": "Garlic",
+        "qty": "2 heads",
+        "for": [
+         "Mon",
+         "Tue",
+         "Wed",
+         "Fri",
+         "Sun"
+        ],
+        "note": "Need 18 cloves."
+       },
+       {
+        "name": "Baby potatoes",
+        "qty": "1.5 lb bag",
+        "for": [
+         "Wed"
+        ]
+       },
+       {
+        "name": "Chopped salad kits",
+        "qty": "2 bags",
+        "for": [
+         "Wed"
+        ]
+       },
+       {
+        "name": "Yellow onions",
+        "qty": "3 lb bag",
+        "for": [
+         "Wed",
+         "Sun"
+        ],
+        "note": "Need 3, beyond the 2 for Monday. Skip if you have 5."
+       },
+       {
+        "name": "Coleslaw mix, plain",
+        "qty": "2 × 14 oz bags",
+        "for": [
+         "Fri"
+        ]
+       },
+       {
+        "name": "Matchstick carrots",
+        "qty": "1 × 10 oz bag",
+        "for": [
+         "Fri"
+        ]
+       },
+       {
+        "name": "Fresh ginger",
+        "qty": "2-inch knob",
+        "for": [
+         "Fri"
+        ]
+       },
+       {
+        "name": "Red bell pepper",
+        "qty": "1",
+        "for": [
+         "Sat"
+        ]
+       },
+       {
+        "name": "Grape tomatoes",
+        "qty": "1 pint (10 oz)",
+        "for": [
+         "Sat"
+        ]
+       },
+       {
+        "name": "Limes",
+        "qty": "3",
+        "for": [
+         "Sat",
+         "Dec 15"
+        ]
+       },
+       {
+        "name": "Carrots, whole",
+        "qty": "2 lb bag",
+        "for": [
+         "Sun"
+        ],
+        "note": "Need 1½ lb."
+       },
+       {
+        "name": "Yukon Gold potatoes",
+        "qty": "2 lb",
+        "for": [
+         "Sun"
+        ]
+       }
+      ]
+     },
+     {
+      "name": "Meat",
+      "items": [
+       {
+        "name": "Lean ground pork",
+        "qty": "2 lb",
+        "for": [
+         "Fri"
+        ],
+        "note": "Need 1¾ lb. Check the use-by date reaches Friday, or freeze it."
+       }
+      ]
+     },
+     {
+      "name": "Dairy",
+      "items": [
+       {
+        "name": "Sliced provolone",
+        "qty": "1 × 8 oz (10+ slices)",
+        "for": [
+         "Mon"
+        ]
+       },
+       {
+        "name": "Low-fat cottage cheese",
+        "qty": "16 oz",
+        "for": [
+         "Tue"
+        ],
+        "note": "Need 1¼ cups."
+       },
+       {
+        "name": "Plain nonfat Greek yogurt",
+        "qty": "5.3 oz cup",
+        "for": [
+         "Sat"
+        ],
+        "note": "Need ½ cup."
+       },
+       {
+        "name": "Cotija, crumbled",
+        "qty": "1 package (~5–10 oz)",
+        "for": [
+         "Sat",
+         "Dec 15"
+        ],
+        "note": "Need ½ cup, plus topping."
+       },
+       {
+        "name": "Light cream cheese",
+        "qty": "8 oz",
+        "for": [
+         "Dec 15"
+        ],
+        "note": "Need 4 oz."
+       }
+      ]
+     },
+     {
+      "name": "Frozen",
+      "items": [
+       {
+        "name": "Shelled edamame",
+        "qty": "2 × 10–12 oz bags",
+        "for": [
+         "Tue",
+         "Fri"
+        ],
+        "note": "Need 3 cups. Buy 1 if you still have a bag."
+       },
+       {
+        "name": "Corn",
+        "qty": "2 × 12 oz bags",
+        "for": [
+         "Sat"
+        ],
+        "note": "Need 4 cups. Buy 1 if your open bag has 2 cups."
+       },
+       {
+        "name": "Pepper and onion strips",
+        "qty": "2 × 12 oz bags",
+        "for": [
+         "Dec 15"
+        ]
+       },
+       {
+        "name": "Green beans, steam-in-bag",
+        "qty": "2 × 12 oz bags",
+        "for": [
+         "Sun"
+        ]
+       }
+      ]
+     },
+     {
+      "name": "Pantry",
+      "items": [
+       {
+        "name": "Dried wheat noodles (lo mein, udon or knife-cut)",
+        "qty": "~13 oz",
+        "for": [
+         "Tue"
+        ]
+       },
+       {
+        "name": "Low-sodium chicken broth",
+        "qty": "2 × 32 oz cartons",
+        "for": [
+         "Wed",
+         "Sun"
+        ],
+        "note": "Need 7 cups."
+       },
+       {
+        "name": "Cannellini beans",
+        "qty": "1 × 15 oz can",
+        "for": [
+         "Wed"
+        ]
+       },
+       {
+        "name": "Fat-free evaporated milk",
+        "qty": "1 × 12 oz can",
+        "for": [
+         "Wed"
+        ]
+       },
+       {
+        "name": "Fire-roasted salsa, medium",
+        "qty": "1 × 16 oz jar",
+        "for": [
+         "Dec 15"
+        ]
+       },
+       {
+        "name": "Black beans",
+        "qty": "1 × 15 oz can",
+        "for": [
+         "Dec 15"
+        ]
+       },
+       {
+        "name": "Chipotle peppers in adobo",
+        "qty": "1 × 7 oz can",
+        "for": [
+         "Dec 15"
+        ],
+        "note": "Need 2 peppers; freeze the rest."
+       },
+       {
+        "name": "Tortilla chips",
+        "qty": "1 bag",
+        "for": [
+         "Dec 15"
+        ],
+        "note": "Optional, for crushing on top."
+       },
+       {
+        "name": "Tomato paste",
+        "qty": "1 × 6 oz can",
+        "for": [
+         "Sun"
+        ]
+       },
+       {
+        "name": "Rice vinegar (unseasoned)",
+        "qty": "1 bottle (~12 oz)",
+        "for": [
+         "Tue",
+         "Fri",
+         "Restock"
+        ]
+       },
+       {
+        "name": "Honey",
+        "qty": "1 bottle (~12 oz)",
+        "for": [
+         "Fri",
+         "Dec 15",
+         "Restock"
+        ]
+       },
+       {
+        "name": "Granola",
+        "qty": "1 bag",
+        "for": [
+         "Restock"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Costco",
+    "groups": [
+     {
+      "name": "Extras",
+      "items": [
+       {
+        "name": "Milk",
+        "qty": "1 pack",
+        "for": [
+         "Restock"
+        ]
+       },
+       {
+        "name": "Ziploc sandwich bags (regular size)",
+        "qty": "1 box",
+        "for": [
+         "Restock"
+        ]
+       },
+       {
+        "name": "Ziploc snack-size bags",
+        "qty": "1 box",
+        "for": [
+         "Restock"
+        ]
+       },
+       {
+        "name": "Treats to hand out individually (shelf-stable)",
+        "qty": "Enough for 7",
+        "for": [
+         "Restock"
+        ],
+        "note": "At least 1 gluten-free, dairy-free and egg-free."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "pantry": [
+   {
+    "name": "Gallon freezer bag",
+    "qty": "1",
+    "note": "For the salsa chicken."
+   },
+   {
+    "name": "Gochujang",
+    "qty": "5 Tbsp"
+   },
+   {
+    "name": "Maple syrup",
+    "qty": "2½ Tbsp"
+   },
+   {
+    "name": "Low-sodium soy sauce",
+    "qty": "~6½ Tbsp"
+   },
+   {
+    "name": "Balsamic vinegar",
+    "qty": "2 Tbsp"
+   },
+   {
+    "name": "Worcestershire sauce",
+    "qty": "1½ Tbsp"
+   },
+   {
+    "name": "Cornstarch",
+    "qty": "1½ Tbsp"
+   },
+   {
+    "name": "Toasted sesame oil",
+    "qty": "1 Tbsp",
+    "note": "Smell it; it goes rancid."
+   },
+   {
+    "name": "Sesame seeds",
+    "qty": "1 Tbsp"
+   },
+   {
+    "name": "Sriracha",
+    "qty": "1 tsp"
+   },
+   {
+    "name": "Calrose rice",
+    "qty": "~4 cups dry"
+   },
+   {
+    "name": "Olive oil",
+    "qty": "2 Tbsp"
+   },
+   {
+    "name": "Neutral oil",
+    "qty": "~¼ cup"
+   },
+   {
+    "name": "Light mayonnaise",
+    "qty": "2 Tbsp"
+   },
+   {
+    "name": "Kosher salt",
+    "qty": "~2½ Tbsp"
+   },
+   {
+    "name": "Spices",
+    "qty": "fennel seed 2 tsp · smoked paprika 3½ tsp · rosemary or Italian seasoning 1 tsp · thyme 1 tsp · oregano 1 tsp · bay leaves 2 · red pepper flakes ½ tsp · chili powder 2½ tsp · cumin 3 tsp · garlic powder 2 tsp · black pepper 3 tsp"
+   }
+  ]
+ }
+}

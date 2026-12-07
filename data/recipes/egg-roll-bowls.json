@@ -1,0 +1,88 @@
+{
+ "name": "Egg Roll Bowls",
+ "cuisine": "Chinese-American",
+ "category": "Mains",
+ "protein": "Pork",
+ "collection": "weekly",
+ "subtitle": "Ground pork, cabbage, carrots and edamame in ginger-garlic soy sauce over rice",
+ "servings": 5,
+ "servingUnit": "portions",
+ "yields": "2 dinners + 3 lunches",
+ "time": "~25 min, ~20 hands-on",
+ "equipment": "12-inch skillet or wok, rice cooker or pot",
+ "macros": {
+  "basis": "per portion, 1 of 5",
+  "kcal": 685,
+  "protein": 43,
+  "carbs": 68,
+  "fat": 25,
+  "fiber": 8,
+  "portion": "About 2 cups pork and vegetables over 1 cup rice.",
+  "note": "Rough estimate from standard nutrition values for the listed amounts, not a lab number."
+ },
+ "before": [],
+ "notes": "Keep the heat high and stop while the cabbage still has some crunch. It wilts further as it sits.",
+ "ingredients": [
+  {
+   "group": "Rice",
+   "items": [
+    "1⅔ cups calrose rice, dry"
+   ]
+  },
+  {
+   "group": "Sauce",
+   "items": [
+    "¼ cup low-sodium soy sauce",
+    "1 Tbsp rice vinegar",
+    "1 Tbsp honey",
+    "2 tsp toasted sesame oil",
+    "1 tsp sriracha"
+   ]
+  },
+  {
+   "group": "Pork and vegetables",
+   "items": [
+    "1¾ lb lean ground pork",
+    "2-inch knob ginger",
+    "4 cloves garlic",
+    "4 scallions",
+    "2 × 14 oz bags coleslaw mix, plain",
+    "1 cup matchstick carrots",
+    "2 cups frozen shelled edamame",
+    "½ tsp white or black pepper"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Rice on",
+   "body": "Rinse **1⅔ cups rice** and start it."
+  },
+  {
+   "title": "Prep",
+   "body": "Grate the ginger (about **2 Tbsp**). Mince **4 cloves garlic**. Slice **4 scallions**, whites and greens apart. Stir the sauce: **¼ cup soy sauce, 1 Tbsp rice vinegar, 1 Tbsp honey, 2 tsp sesame oil** and **1 tsp sriracha**. Open the coleslaw bags; rinse **2 cups edamame** under hot water."
+  },
+  {
+   "title": "Brown the pork",
+   "body": "Skillet over high, dry. Press in **1¾ lb ground pork** and leave it 4 min to brown. Break it up and cook 3 min more. Spoon off all but a thin film of fat.",
+   "timerMin": 4
+  },
+  {
+   "title": "Aromatics",
+   "body": "Add the ginger, garlic and scallion whites. Stir 1 min.",
+   "timerMin": 1
+  },
+  {
+   "title": "Vegetables",
+   "body": "Add **2 × 14 oz bags coleslaw mix** in two handfuls, **1 cup carrots**, the edamame and **½ tsp pepper**. Toss over high 3–4 min.",
+   "timerMin": 3
+  },
+  {
+   "title": "Sauce",
+   "body": "Pour in the sauce and toss 1–2 min, until it coats everything. Serve over the rice with scallion greens."
+  }
+ ],
+ "after": [
+  "Pack 3 lunches. Reheats well."
+ ]
+}

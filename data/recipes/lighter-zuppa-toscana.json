@@ -1,0 +1,91 @@
+{
+ "name": "Lighter Zuppa Toscana",
+ "cuisine": "Italian",
+ "category": "Soups",
+ "protein": "Chicken & turkey",
+ "collection": "weekly",
+ "subtitle": "Italian-spiced turkey and potatoes in a creamy white bean broth, with a chopped salad",
+ "servings": 5,
+ "servingUnit": "portions",
+ "yields": "2 dinners + 3 lunches",
+ "time": "~30 min, ~20 hands-on",
+ "equipment": "Large pot, blender",
+ "macros": {
+  "basis": "per portion, 1 of 5",
+  "kcal": 620,
+  "protein": 47,
+  "carbs": 57,
+  "fat": 21,
+  "fiber": 10,
+  "portion": "About 2 cups soup and 1½ cups salad with half the kit dressing.",
+  "note": "Rough estimate from standard nutrition values for the listed amounts, not a lab number."
+ },
+ "before": [
+  "**1 package (1.7 lb) ground turkey** thawed in the fridge."
+ ],
+ "notes": "A lighter take on the family Zuppa Toscana. Ground turkey seasoned like hot Italian sausage replaces the pork, and white beans blended with evaporated milk replace the heavy cream. Browning the turkey hard is where the flavor comes from. Keep it below a boil once the milk goes in.",
+ "ingredients": [
+  {
+   "group": "Turkey sausage",
+   "items": [
+    "1.7 lb ground turkey, 93/7",
+    "1 Tbsp olive oil",
+    "2 tsp fennel seed, lightly crushed",
+    "1½ tsp smoked paprika",
+    "1 tsp dried rosemary or Italian seasoning",
+    "½ tsp red pepper flakes",
+    "1¼ tsp kosher salt",
+    "½ tsp black pepper"
+   ]
+  },
+  {
+   "group": "Soup",
+   "items": [
+    "1 yellow onion",
+    "4 cloves garlic",
+    "5 cups low-sodium chicken broth",
+    "1½ lb baby potatoes",
+    "1 × 15 oz can cannellini beans",
+    "1 × 12 oz can fat-free evaporated milk",
+    "2 cups chopped kale (optional)"
+   ]
+  },
+  {
+   "group": "Side",
+   "items": [
+    "2 bagged chopped salad kits"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Prep",
+   "body": "Dice **1 onion**. Mince **4 cloves garlic**. Quarter **1½ lb baby potatoes** (about ½-inch pieces). In a cup, mix **2 tsp fennel seed, 1½ tsp smoked paprika, 1 tsp rosemary, ½ tsp red pepper flakes, 1¼ tsp salt** and **½ tsp black pepper**."
+  },
+  {
+   "title": "Brown the turkey",
+   "body": "Large pot over medium-high with **1 Tbsp olive oil**. Press in **1.7 lb ground turkey** and leave it 4 min to brown. Break it up, add the spice cup and the onion, and cook 4 min. Add the garlic for 30 sec.",
+   "timerMin": 4
+  },
+  {
+   "title": "Simmer the potatoes",
+   "body": "Add **5 cups broth** and the potatoes, scraping the bottom. Cover, bring to a boil, then simmer 10–12 min, until a fork slides in.",
+   "timerMin": 12
+  },
+  {
+   "title": "Blend the cream",
+   "body": "While it simmers, drain and rinse **1 × 15 oz can cannellini beans**. Blend with **1 × 12 oz can evaporated milk** until completely smooth."
+  },
+  {
+   "title": "Finish",
+   "body": "Turn the heat to low. Stir in the bean cream (and **2 cups kale**, if using) and warm 2 min without boiling. Taste for salt and serve with the salad.",
+   "timerMin": 2
+  }
+ ],
+ "after": [
+  "Pack 3 lunches with the salad separate. Reheat gently, stirring halfway."
+ ],
+ "source": {
+  "label": "Adapted from the family Zuppa Toscana, made by Lara"
+ }
+}

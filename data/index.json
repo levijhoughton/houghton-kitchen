@@ -241,16 +241,24 @@
   "keto-quiche",
   "mojo-sauce",
   "passionfruit-curd",
-  "raspberry-pretzel-salad"
+  "raspberry-pretzel-salad",
+  "philly-cheesesteaks",
+  "lighter-zuppa-toscana",
+  "egg-roll-bowls",
+  "street-corn-chicken-rice",
+  "herb-butter-spatchcock-turkey",
+  "salsa-chicken-black-beans",
+  "oven-pot-roast"
  ],
  "plans": [
   "2026-10-14",
   "2026-10-22",
   "2026-10-31",
   "2026-11-09",
-  "2026-11-15"
+  "2026-11-15",
+  "2026-12-07"
  ],
- "updated": "2026-11-25",
+ "updated": "2026-12-06",
  "freezer": true,
  "restock": true
 }

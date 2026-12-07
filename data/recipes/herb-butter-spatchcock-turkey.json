@@ -1,0 +1,114 @@
+{
+ "name": "Dry-Brined Spatchcock Turkey with Herb Butter & Gravy",
+ "cuisine": "American",
+ "category": "Mains",
+ "protein": "Chicken & turkey",
+ "collection": "weekly",
+ "subtitle": "Crisp-skinned, with garlic, sage, thyme and lemon butter and make-ahead gravy",
+ "servings": 10,
+ "servingUnit": "servings",
+ "yields": "One 11.4 lb turkey, about 10 servings",
+ "time": "~2 hr 30 min on the day, ~45 hands-on; start 2 days ahead",
+ "equipment": "Kitchen shears, rimmed half-sheet pan and rack, instant-read thermometer, Instant Pot",
+ "before": [
+  "Turkey fully thawed by the brining day. Remove the neck and giblets.",
+  "The salt here is cut by about half because this turkey is already injected with a salt solution. Use unsalted butter and low-sodium broth."
+ ],
+ "notes": "The uncovered fridge time seasons the meat and dries the skin so it crisps. The butter goes under the skin only, because butter on top softens it. Cook by temperature, not time.",
+ "ingredients": [
+  {
+   "group": "Dry brine",
+   "items": [
+    "1 whole turkey, about 11.4 lb",
+    "2 Tbsp Diamond Crystal kosher salt (or 1 Tbsp Morton kosher)",
+    "2 tsp baking powder",
+    "1 tsp black pepper"
+   ]
+  },
+  {
+   "group": "Herb butter",
+   "items": [
+    "8 Tbsp unsalted butter, very soft",
+    "1 Tbsp chopped sage",
+    "1 Tbsp thyme leaves",
+    "1 tsp chopped rosemary",
+    "4 cloves garlic",
+    "1 lemon, zest only",
+    "½ tsp black pepper"
+   ]
+  },
+  {
+   "group": "For the pan",
+   "items": [
+    "2 yellow onions",
+    "4 carrots",
+    "3 stalks celery",
+    "1½ cups water, plus more",
+    "1 Tbsp neutral oil"
+   ]
+  },
+  {
+   "group": "Gravy",
+   "items": [
+    "Turkey backbone, neck and giblets (no liver)",
+    "1 Tbsp neutral oil",
+    "1 yellow onion",
+    "2 carrots",
+    "2 stalks celery",
+    "6 cups low-sodium chicken broth",
+    "4 Tbsp unsalted butter",
+    "6 Tbsp all-purpose flour"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "2 days ahead: spatchcock",
+   "body": "Set the turkey breast side down. Cut along both sides of the backbone with shears and lift it out. Bag the backbone, neck and giblets and refrigerate. Flip the bird and press hard on the breastbone until it cracks and lies flat."
+  },
+  {
+   "title": "2 days ahead: salt",
+   "body": "Pat very dry. Loosen the skin over the breast and thighs with your fingers. Mix **2 Tbsp Diamond Crystal salt (or 1 Tbsp Morton kosher), 2 tsp baking powder** and **1 tsp pepper**. Put half under the skin on the meat and the rest over the underside and skin. Set on the rack over the sheet pan and refrigerate uncovered on the bottom shelf."
+  },
+  {
+   "title": "1 day ahead: stock",
+   "body": "Instant Pot on Sauté with **1 Tbsp oil**. Brown the backbone and neck 10 min. Add the giblets (no liver), **1 onion, 2 carrots** and **2 stalks celery** in chunks, and **6 cups broth**; scrape the bottom. High pressure 45 min, quick release, strain, skim the fat.",
+   "timerMin": 45
+  },
+  {
+   "title": "1 day ahead: gravy and butter",
+   "body": "In a saucepan, melt **4 Tbsp unsalted butter**, whisk in **6 Tbsp flour** and cook 3 min until nutty. Whisk in **4 cups of the stock** gradually and simmer 8–10 min until it coats a spoon. Do not salt yet. Chill in a shallow container. Mash **8 Tbsp soft butter, 1 Tbsp sage, 1 Tbsp thyme, 1 tsp rosemary, 4 cloves garlic** (grated), the zest of **1 lemon** and **½ tsp pepper**; cover and chill."
+  },
+  {
+   "title": "Roasting day: set up (2 hr 45 min before eating)",
+   "body": "Take out the herb butter to soften. Oven to 425°F, rack in the lower-middle. Lift the turkey and rack off the pan and wash the pan. Scatter **2 onions, 4 carrots** and **3 stalks celery**, all in chunks, with **1½ cups water**. The water keeps drippings from smoking."
+  },
+  {
+   "title": "Butter under the skin",
+   "body": "Push the herb butter under the skin over the breast and thighs. Pat the outside dry and rub with **1 Tbsp oil**; no more salt. Tuck the wing tips under. Set the rack over the vegetables."
+  },
+  {
+   "title": "Roast (2 hr 15 min before eating)",
+   "body": "Roast at 425°F. Check at 60 min: turn the pan, add a splash of water if it looks dry, and tent the breast with foil if it is dark.",
+   "timerMin": 60
+  },
+  {
+   "title": "Finish by temperature",
+   "body": "Expect 75–90 min total. It is ready to come out when the thickest part of the breast reads 160°F and the thighs read at least 175°F.",
+   "timerMin": 15
+  },
+  {
+   "title": "Rest 30 min",
+   "body": "Rest on a board, uncovered. Confirm the breast climbs to 165°F; if not, return it to the oven. The oven is free for reheating sides.",
+   "timerMin": 30
+  },
+  {
+   "title": "Gravy and carve",
+   "body": "Strain the pan juices and skim the fat. Bring the gravy to a boil and whisk in juices a few spoonfuls at a time, tasting; they are salty. Cut off the legs, split drumsticks from thighs, lift off each breast whole and slice across the grain."
+  }
+ ],
+ "after": [
+  "Within 2 hours, pull the leftover meat. Refrigerate what you will eat in 3–4 days. Freeze the rest flat in quart bags, about 1½ cups each, with a spoonful of gravy or stock."
+ ],
+ "scaleNote": "Set up for one turkey of about 11.4 lb. Roasting time does not scale; go by temperature."
+}

@@ -1,25 +1,24 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-06",
  "items": [
   {
    "name": "Chicken breasts",
    "amount": "plenty",
-   "note": "30 oz comes out for Sun."
+   "note": "1½ lb comes out Thu Dec 10; 1¾ lb goes in the salsa chicken bag by Dec 12."
   },
   {
    "name": "Chicken tenderloins",
-   "amount": "plenty",
-   "note": "Tue uses 30 oz breast or tenderloins."
+   "amount": "plenty"
   },
   {
    "name": "Ground beef, 93/7",
    "amount": "plenty",
-   "note": "20 oz (Mon) and 1½ lb (Thu) come out this week."
+   "note": "1½ lb comes out Sun Dec 6."
   },
   {
    "name": "Ground turkey, 1.7 lb packages",
    "amount": "plenty",
-   "note": "1 package comes out this week."
+   "note": "1 package comes out Mon Dec 7."
   },
   {
    "name": "Sirloin steaks",
@@ -27,20 +26,18 @@
   },
   {
    "name": "Beef chuck roast",
-   "amount": "1"
-  },
-  {
-   "name": "Thinly sliced beef, Costco pack",
-   "amount": "1 full pack",
-   "note": "Probably ribeye, possibly sirloin."
+   "amount": "1",
+   "note": "Comes out Fri Dec 11."
   },
   {
    "name": "Whole turkey, ~12 lb",
-   "amount": "1"
+   "amount": "1",
+   "note": "11.4 lb, contains up to 4% solution (salt lightly)."
   },
   {
    "name": "Hoagie rolls",
-   "amount": "plenty"
+   "amount": "plenty",
+   "note": "5 come out Dec 7."
   },
   {
    "name": "Pork butt, raw",

@@ -1,0 +1,104 @@
+{
+ "name": "Oven Pot Roast with Potatoes, Carrots & Onions",
+ "cuisine": "American",
+ "category": "Mains",
+ "protein": "Beef",
+ "collection": "weekly",
+ "subtitle": "Slow-braised chuck roast with rich pan gravy and green beans",
+ "servings": 6,
+ "servingUnit": "portions",
+ "yields": "4 dinners + 2 leftover portions",
+ "time": "~4 hr 15 min, ~35 hands-on",
+ "equipment": "Dutch oven or heavy oven-safe pot with a lid",
+ "macros": {
+  "basis": "per portion, 1 of 6",
+  "kcal": 590,
+  "protein": 44,
+  "carbs": 45,
+  "fat": 24,
+  "fiber": 9,
+  "portion": "About 5 oz beef, 1 cup potatoes, ¾ cup carrots, 1 cup green beans and ¼ cup gravy.",
+  "note": "Rough estimate from standard nutrition values for the listed amounts, not a lab number."
+ },
+ "before": [
+  "**3 lb chuck roast** thawed in the fridge. Salt it the night before if you can."
+ ],
+ "notes": "The oven beats the slow cooker here: the braise browns and reduces, so the gravy tastes roasted. The potatoes and carrots go in late so they hold their shape. Slow cooker instead: sear, build the sauce with half the broth, then cook everything on LOW 8–9 hr with the vegetables underneath.",
+ "ingredients": [
+  {
+   "group": "Roast",
+   "items": [
+    "3 lb beef chuck roast",
+    "2 tsp kosher salt",
+    "1 tsp black pepper",
+    "1 Tbsp neutral oil"
+   ]
+  },
+  {
+   "group": "Braise",
+   "items": [
+    "2 yellow onions",
+    "6 cloves garlic",
+    "2 Tbsp tomato paste",
+    "2 cups low-sodium chicken broth",
+    "2 Tbsp balsamic vinegar",
+    "1½ Tbsp Worcestershire sauce",
+    "1 Tbsp low-sodium soy sauce",
+    "1 tsp dried thyme",
+    "2 bay leaves"
+   ]
+  },
+  {
+   "group": "Vegetables",
+   "items": [
+    "2 lb Yukon Gold potatoes",
+    "1½ lb carrots",
+    "2 × 12 oz bags frozen green beans"
+   ]
+  },
+  {
+   "group": "Gravy",
+   "items": [
+    "1½ Tbsp cornstarch",
+    "2 Tbsp cold water"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Season",
+   "body": "Oven to 300°F. Pat **3 lb chuck roast** very dry and season with **2 tsp salt** and **1 tsp pepper**. Cut **2 onions** in thick wedges and smash **6 cloves garlic**."
+  },
+  {
+   "title": "Sear hard",
+   "body": "Pot over medium-high with **1 Tbsp oil**. Sear the roast 5 min per side without moving it, until deep brown. Move to a plate.",
+   "timerMin": 10
+  },
+  {
+   "title": "Build the braise",
+   "body": "Add the onions and cook 4 min. Add the garlic and **2 Tbsp tomato paste**; stir 1–2 min until it darkens. Pour in **2 cups broth, 2 Tbsp balsamic, 1½ Tbsp Worcestershire** and **1 Tbsp soy sauce**, scraping the bottom. Add **1 tsp thyme** and **2 bay leaves**."
+  },
+  {
+   "title": "Braise",
+   "body": "Return the roast, bring to a simmer, cover, and bake 2 hr.",
+   "timerMin": 120
+  },
+  {
+   "title": "Add the vegetables",
+   "body": "Cut **2 lb potatoes** into 1½-inch chunks and **1½ lb carrots** into 2-inch pieces. Turn the roast, tuck the vegetables around it, cover, and bake 75–90 min more, until a fork twists easily in the beef. If it resists, give it 20–30 min longer.",
+   "timerMin": 80
+  },
+  {
+   "title": "Rest and make gravy",
+   "body": "Move the beef and vegetables to a platter under foil. Skim the fat and remove the bay. Boil the juices 5 min, then whisk in **1½ Tbsp cornstarch** stirred with **2 Tbsp cold water** and boil 1 min. Taste for salt. Microwave **2 × 12 oz bags green beans** meanwhile.",
+   "timerMin": 5
+  },
+  {
+   "title": "Serve",
+   "body": "Pull the beef into big chunks, spoon gravy over everything, and pass the rest."
+  }
+ ],
+ "after": [
+  "Store leftover beef in its gravy with the vegetables."
+ ]
+}

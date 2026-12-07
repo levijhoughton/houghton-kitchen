@@ -1,0 +1,82 @@
+{
+ "name": "Smoky Chipotle Salsa Chicken & Black Beans",
+ "cuisine": "Mexican-inspired",
+ "category": "Mains",
+ "protein": "Chicken & turkey",
+ "collection": "weekly",
+ "subtitle": "Freezer-to-slow-cooker chicken in a creamy chipotle-lime sauce, over rice",
+ "servings": 5,
+ "servingUnit": "portions",
+ "yields": "2 dinners + 3 lunches",
+ "time": "4–5 hr on low, ~20 min hands-on",
+ "equipment": "Slow cooker, rice cooker or pot",
+ "macros": {
+  "basis": "per portion, 1 of 5",
+  "kcal": 590,
+  "protein": 47,
+  "carbs": 66,
+  "fat": 13,
+  "fiber": 10,
+  "portion": "About 1½ cups chicken, beans and peppers over ¾ cup rice.",
+  "note": "Rough estimate from standard nutrition values for the listed amounts, not a lab number."
+ },
+ "before": [
+  "The freezer bag must be fully thawed in the fridge, about 36–48 hours."
+ ],
+ "notes": "Chipotles, smoked paprika and honey make plain salsa taste like more. Cream cheese and lime at the end turn the juices into a sauce. Breast dries out past about 5 hours, so start it midday. Instant Pot instead: thawed, 12 min at high pressure with **½ cup water** underneath, then 10 min natural release.",
+ "ingredients": [
+  {
+   "group": "Freezer bag",
+   "items": [
+    "1¾ lb chicken breast",
+    "1 × 16 oz jar fire-roasted salsa",
+    "1 × 15 oz can black beans",
+    "2 × 12 oz bags frozen pepper and onion strips",
+    "2 chipotle peppers in adobo",
+    "1 Tbsp adobo sauce from the can",
+    "1 Tbsp honey",
+    "2 tsp cumin",
+    "1 tsp smoked paprika",
+    "1 tsp dried oregano",
+    "1 tsp garlic powder",
+    "½ tsp kosher salt"
+   ]
+  },
+  {
+   "group": "To finish",
+   "items": [
+    "1¼ cups calrose rice, dry",
+    "4 oz light cream cheese",
+    "1 lime",
+    "Crumbled cotija and crushed tortilla chips"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Make the freezer bag",
+   "body": "Mince **2 chipotles**. Drain and rinse **1 × 15 oz can black beans**. In a gallon freezer bag: **1 × 16 oz jar salsa**, the beans, chipotles, **1 Tbsp adobo, 1 Tbsp honey, 2 tsp cumin, 1 tsp smoked paprika, 1 tsp oregano, 1 tsp garlic powder** and **½ tsp salt**; squish to mix. Add **1¾ lb chicken breast** (straight from the freezer is fine) and **2 × 12 oz bags pepper strips**. Freeze flat."
+  },
+  {
+   "title": "Dump and go",
+   "body": "Empty the thawed bag into the slow cooker with the chicken at the bottom. LOW 4–5 hr, until the chicken reads 165°F.",
+   "timerMin": 270
+  },
+  {
+   "title": "Rice on",
+   "body": "About 25 min before eating, start **1¼ cups rice**."
+  },
+  {
+   "title": "Make it creamy",
+   "body": "Lift out and shred the chicken. Stir **4 oz cream cheese**, in pieces, into the hot juices until melted. Return the chicken, add the juice of **1 lime**, and let it sit 10 min with the lid off.",
+   "timerMin": 10
+  },
+  {
+   "title": "Serve",
+   "body": "Spoon over rice with cotija and crushed chips."
+  }
+ ],
+ "after": [
+  "Pack 3 lunches. Freezes well for 2–3 months, without the rice."
+ ]
+}

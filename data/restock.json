@@ -1,41 +1,4 @@
 {
  "updated": "2026-12-06",
- "items": [
-  {
-   "name": "Rice vinegar (unseasoned)",
-   "qty": "1 bottle (~12 oz)",
-   "store": "Walmart"
-  },
-  {
-   "name": "Honey",
-   "qty": "1 bottle (~12 oz)",
-   "store": "Walmart"
-  },
-  {
-   "name": "Granola",
-   "qty": "1 bag",
-   "store": "Walmart"
-  },
-  {
-   "name": "Treats to hand out individually (shelf-stable, no refrigeration)",
-   "qty": "Enough for 7",
-   "store": "Costco",
-   "note": "Include at least 1 that's gluten-free, dairy-free and egg-free: a separate item, or pick one treat that's all three for everyone"
-  },
-  {
-   "name": "Ziploc sandwich bags (regular size)",
-   "qty": "1 box",
-   "store": "Costco"
-  },
-  {
-   "name": "Ziploc snack-size bags",
-   "qty": "1 box",
-   "store": "Costco"
-  },
-  {
-   "name": "Milk",
-   "qty": "1 pack",
-   "store": "Costco"
-  }
- ]
+ "items": []
 }

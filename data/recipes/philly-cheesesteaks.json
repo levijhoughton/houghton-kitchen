@@ -1,0 +1,83 @@
+{
+ "name": "Philly Cheesesteaks with Roasted Green Beans",
+ "cuisine": "American",
+ "category": "Mains",
+ "protein": "Beef",
+ "collection": "weekly",
+ "subtitle": "Thin-sliced steak, peppers, onions and provolone on toasted hoagies",
+ "servings": 5,
+ "servingUnit": "portions",
+ "yields": "2 dinners + 3 lunches",
+ "time": "~30 min, ~25 hands-on",
+ "equipment": "12-inch skillet, sheet pan",
+ "macros": {
+  "basis": "per portion, 1 of 5",
+  "kcal": 750,
+  "protein": 52,
+  "carbs": 49,
+  "fat": 36,
+  "fiber": 5,
+  "portion": "1 sandwich and about 1 cup green beans.",
+  "note": "Rough estimate from standard nutrition values for the listed amounts, not a lab number."
+ },
+ "before": [
+  "Steak and hoagie rolls thawed."
+ ],
+ "notes": "Dry, very hot and uncrowded is what browns the steak instead of steaming it, so cook it in two batches. Salt it in the pan, not ahead.",
+ "ingredients": [
+  {
+   "group": "Sandwiches",
+   "items": [
+    "1¾ lb thin-sliced steak",
+    "2 yellow onions",
+    "1 bell pepper",
+    "1 Tbsp neutral oil",
+    "¾ tsp kosher salt",
+    "½ tsp black pepper",
+    "10 slices provolone",
+    "5 hoagie rolls"
+   ]
+  },
+  {
+   "group": "Green beans",
+   "items": [
+    "1½ lb trimmed green beans",
+    "1 Tbsp olive oil",
+    "½ tsp kosher salt",
+    "2 cloves garlic"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Beans in",
+   "body": "Oven to 425°F. On a sheet pan, toss **1½ lb green beans** with **1 Tbsp olive oil** and **½ tsp salt**. Roast 18–20 min, until blistered.",
+   "timerMin": 18
+  },
+  {
+   "title": "Prep",
+   "body": "Slice **2 onions** and **1 bell pepper** thin. Mince **2 cloves garlic**. Cut the steak into bite-size strips and pat it very dry. Split **5 rolls**. Set out **10 slices provolone**."
+  },
+  {
+   "title": "Onions and pepper",
+   "body": "Skillet over medium-high with **1 tsp neutral oil**. Cook the onions and pepper 8 min, until soft and browned at the edges. Move them to a bowl.",
+   "timerMin": 8
+  },
+  {
+   "title": "Sear the steak in two batches",
+   "body": "Skillet to high with **1 tsp neutral oil**. Spread in half the steak and leave it 1 min, then toss 1 min more. Move it to the bowl. Repeat with **1 tsp neutral oil** and the rest."
+  },
+  {
+   "title": "Finish beans, toast rolls",
+   "body": "Toss the garlic through the hot beans. Push them to one side, lay the rolls cut side up on the pan, and return to the oven 2–3 min.",
+   "timerMin": 2
+  },
+  {
+   "title": "Melt and fill",
+   "body": "Return everything to the skillet with **¾ tsp salt** and **½ tsp pepper**. Pull the pan to low, lay the provolone over the top, cover 1 min, and scoop into the rolls."
+  }
+ ],
+ "after": [
+  "Pack 3 lunches with the filling, beans and rolls kept separate so the bread stays dry. Reheat the filling, then build."
+ ]
+}
