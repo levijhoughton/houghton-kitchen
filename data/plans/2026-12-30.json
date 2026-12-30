@@ -13,8 +13,16 @@
   {
    "date": "2026-12-31",
    "day": "Thu",
-   "recipeId": "sirloin-potatoes-broccoli",
-   "title": "Seared sirloin, potatoes & broccoli",
+   "recipeId": "flan-casero",
+   "title": "Flan casero (dessert, make the night before)",
+   "sizing": "6 slices",
+   "leftovers": ""
+  },
+  {
+   "date": "2026-12-31",
+   "day": "Thu",
+   "recipeId": "argentine-sirloin-chimichurri",
+   "title": "Argentine sirloin, chimichurri, provoleta & papas a la provenzal",
    "sizing": "2 + 1 lunch",
    "leftovers": "1 lunch"
   },
@@ -123,12 +131,13 @@
         "name": "Yellow onions",
         "qty": "5 lb bag",
         "for": [
+         "Thu",
          "Sat",
          "Sun",
          "Tue",
          "Jan 6"
         ],
-        "note": "Need about 8."
+        "note": "Need about 9."
        },
        {
         "name": "Carrots, whole",
@@ -149,13 +158,6 @@
         "note": "Need 8 stalks."
        },
        {
-        "name": "Broccoli florets",
-        "qty": "1 lb",
-        "for": [
-         "Thu"
-        ]
-       },
-       {
         "name": "English cucumbers",
         "qty": "2",
         "for": [
@@ -172,8 +174,9 @@
        },
        {
         "name": "Garlic, fresh",
-        "qty": "2 heads",
+        "qty": "3 heads",
         "for": [
+         "Thu",
          "Sat",
          "Sun",
          "Tue",
@@ -220,8 +223,9 @@
        },
        {
         "name": "Flat-leaf parsley",
-        "qty": "1 bunch",
+        "qty": "2 bunches",
         "for": [
+         "Thu",
          "Sun",
          "Jan 6"
         ],
@@ -234,6 +238,28 @@
          "Sun"
         ],
         "note": "Need 3 Tbsp sage, 2 Tbsp thyme, 1 tsp rosemary."
+       },
+       {
+        "name": "Romaine or butter lettuce",
+        "qty": "1 head",
+        "for": [
+         "Thu"
+        ]
+       },
+       {
+        "name": "Tomatoes",
+        "qty": "3 medium",
+        "for": [
+         "Thu"
+        ]
+       },
+       {
+        "name": "Grapes",
+        "qty": "1 small bag",
+        "for": [
+         "Thu"
+        ],
+        "note": "Optional."
        }
       ]
      },
@@ -272,20 +298,41 @@
        },
        {
         "name": "Eggs",
-        "qty": "5",
+        "qty": "1 dozen",
         "for": [
+         "Thu",
          "Fri",
          "Sun"
         ],
-        "note": "Skip if you have them."
+        "note": "Need 10."
        },
        {
         "name": "Whipped cream",
         "qty": "1 can",
         "for": [
+         "Thu",
          "Fri"
         ],
-        "note": "Optional, for the cake."
+        "note": "For the flan and cake."
+       },
+       {
+        "name": "Whole milk",
+        "qty": "½ gallon",
+        "for": [
+         "Thu",
+         "Sat",
+         "Sun",
+         "Jan 6"
+        ],
+        "note": "Need about 4¼ cups. Skip if you have it."
+       },
+       {
+        "name": "Provolone, thick piece",
+        "qty": "8 oz",
+        "for": [
+         "Thu"
+        ],
+        "note": "About 1 inch thick, not sliced."
        }
       ]
      },
@@ -355,12 +402,13 @@
        },
        {
         "name": "Sourdough or country bread",
-        "qty": "2 loaves, or 1 of 1½ lb",
+        "qty": "2 loaves",
         "for": [
+         "Thu",
          "Sun",
          "Jan 6"
         ],
-        "note": "Need 1 lb plus 2 slices."
+        "note": "Need 1 lb plus 5 slices."
        },
        {
         "name": "Pecans",
@@ -382,6 +430,23 @@
         "qty": "2",
         "for": [
          "Restock"
+        ]
+       },
+       {
+        "name": "Sparkling cider",
+        "qty": "1 bottle",
+        "for": [
+         "Thu"
+        ],
+        "note": "Optional."
+       },
+       {
+        "name": "Bay leaves",
+        "qty": "1 jar",
+        "for": [
+         "Restock",
+         "Sun",
+         "Tue"
         ]
        }
       ]
@@ -485,11 +550,11 @@
    },
    {
     "name": "Dried oregano",
-    "qty": "2 tsp"
+    "qty": "~4½ tsp"
    },
    {
     "name": "Garlic powder",
-    "qty": "2 tsp"
+    "qty": "1 tsp"
    },
    {
     "name": "Almond extract",
@@ -498,15 +563,11 @@
    },
    {
     "name": "Sugar",
-    "qty": "~3 cups"
+    "qty": "~4½ cups"
    },
    {
     "name": "All-purpose flour",
     "qty": "~2½ cups"
-   },
-   {
-    "name": "Milk",
-    "qty": "~2 cups"
    },
    {
     "name": "Potatoes",
@@ -523,12 +584,24 @@
    },
    {
     "name": "Neutral and olive oil",
-    "qty": "~½ cup total"
+    "qty": "~1¼ cups total"
    },
    {
     "name": "Rice cake ingredients",
     "qty": "for Saturday",
     "note": "2 jalapeños, 5 slices American cheese, 1 oz parmesan, ½ cup panko, 2 scallions, gochujang, gochugaru, smoked paprika, soy sauce, rice vinegar, sesame oil."
+   },
+   {
+    "name": "Red wine vinegar",
+    "qty": "3 Tbsp"
+   },
+   {
+    "name": "Red pepper flakes",
+    "qty": "¾ tsp"
+   },
+   {
+    "name": "Vanilla",
+    "qty": "2 tsp"
    }
   ]
  }

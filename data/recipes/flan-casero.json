@@ -1,0 +1,88 @@
+{
+ "name": "Flan Casero",
+ "cuisine": "Argentine",
+ "category": "Desserts",
+ "collection": "weekly",
+ "subtitle": "Classic baked milk-and-egg custard with caramel and whipped cream",
+ "servings": 6,
+ "servingUnit": "slices",
+ "yields": "One loaf-pan flan, about 6 slices",
+ "time": "~8 hr, ~20 min hands-on (mostly chilling)",
+ "equipment": "9×5 metal loaf pan or 8-inch round cake pan, deeper baking dish for the water bath, saucepan, strainer",
+ "macros": {
+  "basis": "per slice, 1 of 6",
+  "kcal": 310,
+  "protein": 9,
+  "carbs": 52,
+  "fat": 8,
+  "fiber": 0,
+  "portion": "A 1½-inch slice with caramel. Whipped cream is extra.",
+  "note": "Rough estimate from standard nutrition values for the listed amounts, not a lab number."
+ },
+ "before": [
+  "Make it the night before. It needs at least 6 hours in the fridge to set and to loosen the caramel.",
+  "Caramel is hotter than boiling water and burns badly. Keep hands clear and don't taste it."
+ ],
+ "notes": "Bake it gently: the water bath and a low oven keep the custard smooth. Bubbles or a grainy texture mean it got too hot. Pull it while the center still wobbles.",
+ "scaleNote": "Set up for one 9×5 pan. Bake time and pan size don't scale.",
+ "ingredients": [
+  {
+   "group": "Caramel",
+   "items": [
+    "¾ cup sugar",
+    "2 Tbsp water"
+   ]
+  },
+  {
+   "group": "Custard",
+   "items": [
+    "2½ cups whole milk",
+    "5 eggs",
+    "⅔ cup sugar",
+    "2 tsp vanilla",
+    "1 pinch salt"
+   ]
+  },
+  {
+   "group": "To serve",
+   "items": [
+    "Whipped cream"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Oven and water",
+   "body": "Heat the oven to 325°F. Set the loaf pan inside a deeper baking dish. Put a kettle on to boil."
+  },
+  {
+   "title": "Caramel",
+   "body": "In a dry saucepan over medium, melt **¾ cup sugar** with **2 Tbsp water**. Swirl, don't stir, **6–9 min** until deep amber. Pour into the loaf pan right away and tilt to coat the bottom. Let it harden."
+  },
+  {
+   "title": "Warm the milk",
+   "body": "Heat **2½ cups milk** with **⅔ cup sugar** and **1 pinch salt** until steaming and the sugar dissolves. Don't boil."
+  },
+  {
+   "title": "Mix the custard",
+   "body": "Gently whisk **5 eggs** and **2 tsp vanilla** without making foam. Slowly whisk in the warm milk. Strain into the loaf pan and skim off any bubbles."
+  },
+  {
+   "title": "Bake in a water bath",
+   "body": "Pour hot water into the outer dish, halfway up the loaf pan. Bake **50–65 min**, until the edges are set and the center still wobbles like gelatin (about 175°F inside).",
+   "timerMin": 50
+  },
+  {
+   "title": "Cool and chill",
+   "body": "Lift the pan out of the water. Cool **1 hr**, cover, and refrigerate at least 6 hours or overnight.",
+   "timerMin": 60
+  },
+  {
+   "title": "Unmold",
+   "body": "Run a thin knife around the edge. Dip the pan bottom in hot water for **30 sec**, put a rimmed plate on top, and flip. Slice and serve with its caramel and whipped cream."
+  }
+ ],
+ "after": [
+  "Keeps 3–4 days, covered, in the fridge."
+ ]
+}

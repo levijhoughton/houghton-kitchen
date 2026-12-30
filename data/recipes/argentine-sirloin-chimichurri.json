@@ -1,0 +1,117 @@
+{
+ "name": "Argentine-Style Sirloin with Chimichurri, Provoleta & Papas a la Provenzal",
+ "cuisine": "Argentine",
+ "category": "Mains",
+ "protein": "Beef",
+ "collection": "weekly",
+ "subtitle": "Seared steak, garlic-parsley potatoes, lettuce-tomato-onion salad and a seared provolone starter",
+ "servings": 3,
+ "servingUnit": "portions",
+ "yields": "2 dinners + 1 lunch",
+ "time": "~55 min, ~35 hands-on",
+ "equipment": "Sheet pan, heavy skillet (cast iron if you have it), thermometer",
+ "macros": {
+  "basis": "per portion, 1 of 3",
+  "kcal": 870,
+  "protein": 60,
+  "carbs": 53,
+  "fat": 47,
+  "fiber": 7,
+  "portion": "About 5 oz cooked steak with 1½ Tbsp chimichurri, 1¼ cups potatoes, 1½ cups salad, and a third of the provoleta with a slice of bread.",
+  "note": "Rough estimate from standard nutrition values for the listed amounts, not a lab number. Without the provoleta and bread: about 590 kcal and 40 g protein."
+ },
+ "before": [
+  "Chimichurri is best made the night before or at least 2 hours ahead. Refrigerate it, then bring to room temperature.",
+  "For thinner steaks, sear 2–3 min per side and go by temperature. Sear two in batches if they'd crowd the pan."
+ ],
+ "notes": "An indoor version of an asado plate, using a skillet instead of a grill. The raw garlic and parsley go on the potatoes after roasting so they stay fresh and don't burn. USDA's minimum for steak is 145°F with a 3-minute rest.",
+ "ingredients": [
+  {
+   "group": "Chimichurri",
+   "items": [
+    "½ cup finely chopped flat-leaf parsley",
+    "4 cloves garlic",
+    "2 tsp dried oregano",
+    "½ tsp red pepper flakes",
+    "2 Tbsp red wine vinegar",
+    "⅓ cup olive oil",
+    "½ tsp kosher salt"
+   ]
+  },
+  {
+   "group": "Steak",
+   "items": [
+    "1¼ lb top sirloin, 1 thick steak or 2 smaller ones",
+    "1 tsp kosher salt",
+    "½ tsp black pepper",
+    "1 tsp neutral oil"
+   ]
+  },
+  {
+   "group": "Papas a la provenzal",
+   "items": [
+    "1½ lb potatoes",
+    "1 Tbsp olive oil",
+    "¾ tsp kosher salt",
+    "2 cloves garlic",
+    "¼ cup chopped parsley"
+   ]
+  },
+  {
+   "group": "Salad",
+   "items": [
+    "1 head romaine or butter lettuce",
+    "3 tomatoes",
+    "¼ onion",
+    "1 Tbsp olive oil",
+    "1 Tbsp red wine vinegar",
+    "¼ tsp kosher salt"
+   ]
+  },
+  {
+   "group": "Provoleta",
+   "items": [
+    "8 oz provolone, in 1 thick piece",
+    "½ tsp dried oregano",
+    "¼ tsp red pepper flakes",
+    "3 slices sourdough, toasted"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Ahead: chimichurri",
+   "body": "Finely chop **½ cup parsley** and mince **4 cloves garlic**. Stir with **2 tsp oregano, ½ tsp red pepper flakes, ½ tsp salt** and **2 Tbsp vinegar**; wait **5 min**, then stir in **⅓ cup olive oil**."
+  },
+  {
+   "title": "Oven on, steak salted",
+   "body": "Put an empty sheet pan in the oven and heat to 425°F. Pat **1¼ lb sirloin** dry and season with **1 tsp salt** and **½ tsp pepper**. Unwrap the provolone and leave it out on a plate."
+  },
+  {
+   "title": "Potatoes in",
+   "body": "Cut **1½ lb potatoes** into 1-inch chunks. Toss with **1 Tbsp oil** and **¾ tsp salt** and spread on the hot pan. Roast **30–35 min**, flipping once at 20 min, until deep golden.",
+   "timerMin": 20
+  },
+  {
+   "title": "Salad and garnish, while they roast",
+   "body": "Mince **2 cloves garlic** with **¼ cup parsley** for the potatoes. Tear **1 head lettuce**, wedge **3 tomatoes**, and slice **¼ onion** thin. Dress with **1 Tbsp oil, 1 Tbsp vinegar** and **¼ tsp salt** just before serving."
+  },
+  {
+   "title": "Sear the steak",
+   "body": "When the potatoes have about 12 min left: skillet over medium-high **3 min**, then **1 tsp neutral oil** and the steak. Sear **4 min**, flip, and sear **3–5 min** more until the center reads 125–130°F for medium-rare. Rest on a board.",
+   "timerMin": 4
+  },
+  {
+   "title": "Provoleta",
+   "body": "Wipe the skillet and return it to medium-high. Add **8 oz provolone** and sear **1–2 min** until the bottom is crusted. Flip with a thin spatula, top with **½ tsp oregano** and **¼ tsp red pepper flakes**, and cook **1 min** until it's soft but holding shape. Eat right away with **3 slices toast**."
+  },
+  {
+   "title": "Finish and serve",
+   "body": "Toss the hot potatoes with the garlic and parsley. Slice the steak thin against the grain and spoon chimichurri over it. Serve with the salad."
+  }
+ ],
+ "after": [
+  "Pack 1 lunch: steak, potatoes and chimichurri, with undressed salad separate.",
+  "Extra chimichurri keeps about 3–4 days in the fridge."
+ ]
+}
