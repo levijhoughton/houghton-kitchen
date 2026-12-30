@@ -5,8 +5,8 @@
   {
    "date": "2026-12-30",
    "day": "Wed",
-   "recipeId": "keema-matar",
-   "title": "Keema matar with basmati & raita",
+   "recipeId": "instant-pot-salsa-chicken-bowls",
+   "title": "Chipotle salsa chicken burrito bowls",
    "sizing": "2 + 3 lunches",
    "leftovers": "lunches Thu–Sat"
   },
@@ -87,7 +87,7 @@
   {
    "date": "2026-12-30",
    "when": "Today",
-   "what": "Thaw **1½ lb ground beef** in cold water. Move the **whole turkey** and **2 sirloins** to the fridge."
+   "what": "Move the **whole turkey** and **2 sirloins** to the fridge."
   },
   {
    "date": "2027-01-02",
@@ -123,13 +123,12 @@
         "name": "Yellow onions",
         "qty": "5 lb bag",
         "for": [
-         "Wed",
          "Sat",
          "Sun",
          "Tue",
          "Jan 6"
         ],
-        "note": "Need about 10."
+        "note": "Need about 8."
        },
        {
         "name": "Carrots, whole",
@@ -158,33 +157,23 @@
        },
        {
         "name": "English cucumbers",
-        "qty": "3",
+        "qty": "2",
         "for": [
-         "Wed",
          "Sat"
         ]
        },
        {
-        "name": "Jalapeños",
-        "qty": "2",
+        "name": "Jalapeño",
+        "qty": "1",
         "for": [
-         "Wed",
          "Tue"
         ],
         "note": "Beyond the 2 for the rice cakes."
        },
        {
-        "name": "Fresh ginger",
-        "qty": "1 small knob (2 in)",
-        "for": [
-         "Wed"
-        ]
-       },
-       {
         "name": "Garlic, fresh",
-        "qty": "3 heads",
+        "qty": "2 heads",
         "for": [
-         "Wed",
          "Sat",
          "Sun",
          "Tue",
@@ -193,10 +182,9 @@
         "note": "Or 1 head for the herb butter plus an 8 oz jar of minced."
        },
        {
-        "name": "Lemons",
-        "qty": "2",
+        "name": "Lemon",
+        "qty": "1",
         "for": [
-         "Wed",
          "Sun",
          "Jan 6"
         ]
@@ -268,12 +256,11 @@
         "name": "Plain nonfat Greek yogurt",
         "qty": "32 oz tub",
         "for": [
-         "Wed",
          "Sun",
          "Tue",
          "Jan 6"
         ],
-        "note": "Need 3½ cups."
+        "note": "Need 2 cups."
        },
        {
         "name": "Monterey Jack, shredded",
@@ -306,13 +293,6 @@
       "name": "Frozen",
       "items": [
        {
-        "name": "Peas",
-        "qty": "1 × 12 oz bag",
-        "for": [
-         "Wed"
-        ]
-       },
-       {
         "name": "Green beans, steam-in-bag",
         "qty": "2 × 12 oz bags",
         "for": [
@@ -333,35 +313,12 @@
       "name": "Pantry",
       "items": [
        {
-        "name": "Basmati rice",
-        "qty": "2 lb bag",
-        "for": [
-         "Wed"
-        ],
-        "note": "Need 1½ cups."
-       },
-       {
-        "name": "Crushed tomatoes",
-        "qty": "1 × 15 oz can",
-        "for": [
-         "Wed"
-        ]
-       },
-       {
         "name": "Fire-roasted diced tomatoes",
         "qty": "1 × 28 oz can",
         "for": [
          "Tue"
         ],
         "note": "Or 2 × 14.5 oz."
-       },
-       {
-        "name": "Tomato paste",
-        "qty": "1 small can or tube",
-        "for": [
-         "Wed"
-        ],
-        "note": "Need 1 Tbsp."
        },
        {
         "name": "Black beans",
@@ -374,10 +331,11 @@
         "name": "Low-sodium chicken broth",
         "qty": "3 × 32 oz cartons",
         "for": [
+         "Wed",
          "Sat",
          "Sun"
         ],
-        "note": "Need 8¾ cups."
+        "note": "Need 9¼ cups."
        },
        {
         "name": "Dried ancho chiles",
@@ -492,43 +450,34 @@
   ],
   "pantry": [
    {
-    "name": "Garam masala",
-    "qty": "1 Tbsp",
-    "note": "Tonight. Buy fresh if it has faded."
-   },
-   {
-    "name": "Cumin seeds",
-    "qty": "1½ tsp",
-    "note": "Tonight."
-   },
-   {
-    "name": "Cinnamon stick",
-    "qty": "1",
-    "note": "Tonight. Or ¼ tsp ground."
+    "name": "Burrito bowl ingredients",
+    "qty": "for Wednesday",
+    "note": "1¾ lb chicken breast, 16 oz jar fire-roasted salsa, 15 oz can black beans, 2 × 12 oz bags pepper and onion strips, 2 chipotles in adobo, 4 oz light cream cheese, 1 lime, honey, smoked paprika, cotija, tortilla chips."
    },
    {
     "name": "Turmeric",
-    "qty": "1¼ tsp"
+    "qty": "½ tsp"
    },
    {
     "name": "Ground coriander",
-    "qty": "5 tsp"
+    "qty": "2 tsp"
    },
    {
     "name": "Ground cumin",
-    "qty": "~6 tsp"
+    "qty": "6½ tsp"
    },
    {
     "name": "Paprika",
-    "qty": "2½ tsp"
-   },
-   {
-    "name": "Cayenne",
-    "qty": "¼ tsp"
+    "qty": "1 tsp"
    },
    {
     "name": "Bay leaves",
-    "qty": "4"
+    "qty": "2"
+   },
+   {
+    "name": "Ground cinnamon",
+    "qty": "½ tsp",
+    "note": "For the kofta."
    },
    {
     "name": "Allspice",
@@ -536,11 +485,11 @@
    },
    {
     "name": "Dried oregano",
-    "qty": "1 tsp"
+    "qty": "2 tsp"
    },
    {
     "name": "Garlic powder",
-    "qty": "1 tsp"
+    "qty": "2 tsp"
    },
    {
     "name": "Almond extract",
@@ -566,7 +515,7 @@
    },
    {
     "name": "Calrose rice",
-    "qty": "1⅓ cups dry"
+    "qty": "~2⅔ cups dry"
    },
    {
     "name": "Kosher salt",
