@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-30",
  "items": [
   {
    "name": "GU energy gels",
@@ -10,6 +10,16 @@
    "name": "Baking powder",
    "qty": "1 container",
    "store": "Walmart"
+  },
+  {
+   "name": "Butter",
+   "qty": "1 pack",
+   "store": "Costco"
+  },
+  {
+   "name": "Ground turkey",
+   "qty": "1 pack",
+   "store": "Costco"
   }
  ]
 }
