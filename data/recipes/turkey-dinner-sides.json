@@ -1,0 +1,108 @@
+{
+ "name": "Turkey Dinner Sides",
+ "cuisine": "American",
+ "category": "Sides",
+ "protein": "Pork",
+ "collection": "weekly",
+ "subtitle": "Sausage-herb dressing, mashed potatoes, cranberry sauce and green beans, timed around the turkey",
+ "servings": 6,
+ "servingUnit": "servings",
+ "yields": "4 plates + leftovers",
+ "time": "~1 hr 45 min of work, split over Sat and Sun",
+ "equipment": "9×13 baking dish, large skillet, large pot, small saucepan",
+ "before": [
+  "The timing below assumes dinner at a set hour; count back from it. It fits the turkey recipe's oven schedule.",
+  "The 9×13 dish needs to be free on Sunday."
+ ],
+ "notes": "The dressing bakes in its own dish while the turkey rests, so it gets a crisp top and one oven handles everything. Cranberry sauce and the dried bread are done Saturday.",
+ "ingredients": [
+  {
+   "group": "Cranberry sauce",
+   "items": [
+    "12 oz cranberries",
+    "¾ cup sugar",
+    "1 orange, zest and juice",
+    "¼ cup water"
+   ]
+  },
+  {
+   "group": "Sausage-herb dressing",
+   "items": [
+    "1 lb sourdough or country bread",
+    "1 lb pork sausage, breakfast or mild Italian",
+    "6 Tbsp unsalted butter",
+    "1 large yellow onion",
+    "3 stalks celery",
+    "1 apple",
+    "3 cloves garlic",
+    "2 Tbsp chopped sage",
+    "1 Tbsp thyme leaves",
+    "¼ cup chopped parsley",
+    "2 cups low-sodium chicken broth",
+    "2 eggs",
+    "½ tsp kosher salt",
+    "½ tsp black pepper"
+   ]
+  },
+  {
+   "group": "Mashed potatoes",
+   "items": [
+    "2½ lb potatoes",
+    "1 Tbsp kosher salt (for the water)",
+    "4 Tbsp unsalted butter",
+    "½ cup milk",
+    "½ cup plain Greek yogurt",
+    "¾ tsp kosher salt"
+   ]
+  },
+  {
+   "group": "Green beans",
+   "items": [
+    "2 bags steam-in-bag green beans (12 oz each)",
+    "1 Tbsp unsalted butter",
+    "1 tsp lemon juice"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Saturday: cranberry sauce",
+   "body": "Simmer **12 oz cranberries, ¾ cup sugar, ¼ cup water** and the zest and juice of **1 orange** for **10 min** until most have popped. It thickens as it cools. Refrigerate.",
+   "timerMin": 10
+  },
+  {
+   "title": "Saturday: dry the bread",
+   "body": "Cut **1 lb bread** into ¾-inch cubes and leave spread out on the counter overnight. Same-day shortcut: 300°F for 25–30 min."
+  },
+  {
+   "title": "Sunday, 2 hr before dinner: dressing base",
+   "body": "Brown **1 lb sausage** in a large skillet, **6–8 min**. Spoon off extra fat. Add **6 Tbsp butter**, **1 onion**, **3 stalks celery** and **1 apple**, all diced, and cook **8 min** until soft. Add **3 cloves garlic**, **2 Tbsp sage** and **1 Tbsp thyme** for **1 min**.",
+   "timerMin": 8
+  },
+  {
+   "title": "Combine the dressing",
+   "body": "In a big bowl whisk **2 eggs, 2 cups broth, ½ tsp salt** and **½ tsp pepper**. Fold in the bread, the sausage mixture and **¼ cup parsley**. Let it soak **10 min**. Pack into a buttered 9×13 dish, cover with foil, and refrigerate until the turkey comes out."
+  },
+  {
+   "title": "1 hr before dinner: potatoes",
+   "body": "Cut **2½ lb potatoes** into 1½-inch chunks. Cover with cold water and **1 Tbsp salt**, boil, then simmer **12–15 min** until a knife slides in.",
+   "timerMin": 15
+  },
+  {
+   "title": "Turkey out, dressing in",
+   "body": "When the turkey comes out, bake the dressing at 425°F, covered, **25 min**, then uncovered **10–15 min** until the top is crisp and the center reads 165°F.",
+   "timerMin": 25
+  },
+  {
+   "title": "Mash",
+   "body": "Drain the potatoes and let them steam dry **2 min**. Mash with **4 Tbsp butter**, then **½ cup warm milk, ½ cup yogurt** and **¾ tsp salt**. Cover to keep warm."
+  },
+  {
+   "title": "Green beans and serve",
+   "body": "Microwave **2 bags green beans** per the package. Toss with **1 Tbsp butter, 1 tsp lemon juice** and a pinch of salt."
+  }
+ ],
+ "after": [
+  "Refrigerate leftovers within 2 hours. Dressing and mash keep 3–4 days."
+ ]
+}

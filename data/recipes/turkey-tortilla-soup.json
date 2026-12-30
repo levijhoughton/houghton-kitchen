@@ -1,0 +1,110 @@
+{
+ "name": "Turkey Tortilla Soup",
+ "cuisine": "Mexican",
+ "category": "Soups",
+ "protein": "Chicken & turkey",
+ "collection": "weekly",
+ "subtitle": "Charred tomato and ancho broth with leftover turkey, black beans, corn and crisp tortilla strips",
+ "servings": 6,
+ "servingUnit": "bowls",
+ "yields": "2 dinners + 4 more bowls",
+ "time": "~50 min, ~30 hands-on, plus stock",
+ "equipment": "Instant Pot (stock and soup), blender, sheet pan",
+ "macros": {
+  "basis": "per portion, 1 of 6",
+  "kcal": 530,
+  "protein": 45,
+  "carbs": 52,
+  "fat": 14,
+  "fiber": 12,
+  "portion": "About 2 cups soup with a small handful of tortilla strips, a sprinkle of cheese and a spoonful of yogurt.",
+  "note": "Rough estimate from standard nutrition values for the listed amounts, not a lab number."
+ },
+ "before": [
+  "The stock step uses the turkey carcass and can be done any time from Sunday night. No carcass: use 7 cups low-sodium chicken broth."
+ ],
+ "notes": "Frying the blended chile and tomato base before adding stock is what gives the soup depth. The turkey is already cooked, so it goes in at the end just to warm through. Beans and corn are additions to the classic soup.",
+ "ingredients": [
+  {
+   "group": "Stock",
+   "items": [
+    "1 turkey carcass",
+    "1 yellow onion, halved",
+    "1 carrot",
+    "2 bay leaves",
+    "8 cups water"
+   ]
+  },
+  {
+   "group": "Soup",
+   "items": [
+    "2 dried ancho chiles",
+    "1 × 28 oz can fire-roasted diced tomatoes",
+    "1 yellow onion",
+    "4 cloves garlic",
+    "1 jalapeño",
+    "1 Tbsp neutral oil",
+    "1½ tsp ground cumin",
+    "1 tsp dried oregano",
+    "7 cups turkey stock",
+    "2 carrots",
+    "2 × 15 oz cans black beans",
+    "2 cups frozen corn",
+    "5 cups shredded cooked turkey (about 1½ lb)",
+    "2 limes",
+    "1½ tsp kosher salt, to start"
+   ]
+  },
+  {
+   "group": "Topping",
+   "items": [
+    "8 corn tortillas",
+    "1 Tbsp neutral oil",
+    "¾ cup shredded Monterey Jack",
+    "½ cup plain Greek yogurt"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Stock, ahead",
+   "body": "Break up **1 carcass** in the Instant Pot with **1 onion, 1 carrot, 2 bay leaves** and **8 cups water** (stay under the max line). High pressure 60 min, natural release 20 min. Strain, chill, and lift off the fat.",
+   "timerMin": 60
+  },
+  {
+   "title": "Tortilla strips",
+   "body": "Oven to 400°F. Cut **8 tortillas** into thin strips, toss with **1 Tbsp oil** and a pinch of salt, and bake **12–14 min**, stirring once, until crisp.",
+   "timerMin": 12
+  },
+  {
+   "title": "Chiles",
+   "body": "Stem and seed **2 anchos**. Toast **20–30 sec** per side in the Instant Pot on Sauté until fragrant, then soak in hot water **10 min**.",
+   "timerMin": 10
+  },
+  {
+   "title": "Blend the base",
+   "body": "While they soak, roughly chop **1 onion, 4 cloves garlic** and **1 jalapeño** (seeded for less heat). Blend with the drained anchos and **1 × 28 oz can tomatoes** until smooth. Slice **2 carrots** thin."
+  },
+  {
+   "title": "Fry the base",
+   "body": "Instant Pot on Sauté with **1 Tbsp oil**. Pour in the puree carefully; it spatters. Add **1½ tsp cumin** and **1 tsp oregano** and cook **8 min**, stirring, until darker and thick.",
+   "timerMin": 8
+  },
+  {
+   "title": "Simmer",
+   "body": "Add **7 cups stock**, the carrots, **2 × 15 oz cans black beans** (drained and rinsed), **2 cups corn** and **1½ tsp salt**. Simmer **10–12 min** until the carrots are tender.",
+   "timerMin": 10
+  },
+  {
+   "title": "Turkey and lime",
+   "body": "Stir in **5 cups turkey** and heat **3 min** until steaming hot. Add the juice of **1½ limes**. Taste for salt; unsalted stock may need more."
+  },
+  {
+   "title": "Serve",
+   "body": "Top bowls with tortilla strips, **¾ cup cheese** and **½ cup yogurt**, divided. Wedges from the remaining lime on the side."
+  }
+ ],
+ "after": [
+  "Pack the extra bowls with strips and toppings separate. Freezes well without toppings."
+ ]
+}

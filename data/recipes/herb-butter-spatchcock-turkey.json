@@ -8,10 +8,10 @@
  "servings": 10,
  "servingUnit": "servings",
  "yields": "One 11.4 lb turkey, about 10 servings",
- "time": "~2 hr 30 min on the day, ~45 hands-on; start 2 days ahead",
- "equipment": "Kitchen shears, rimmed half-sheet pan and rack, instant-read thermometer, Instant Pot",
+ "time": "~2 hr 45 min on the day, ~45 hands-on; start 1–2 days ahead",
+ "equipment": "Kitchen shears, rimmed half-sheet pan, instant-read thermometer, Instant Pot",
  "before": [
-  "Turkey fully thawed by the brining day. Remove the neck and giblets.",
+  "Turkey fully thawed before you cut it. Remove the neck and giblets.",
   "The salt here is cut by about half because this turkey is already injected with a salt solution. Use unsalted butter and low-sodium broth."
  ],
  "notes": "The uncovered fridge time seasons the meat and dries the skin so it crisps. The butter goes under the skin only, because butter on top softens it. Cook by temperature, not time.",
@@ -63,12 +63,12 @@
  ],
  "steps": [
   {
-   "title": "2 days ahead: spatchcock",
+   "title": "1–2 days ahead: spatchcock",
    "body": "Set the turkey breast side down. Cut along both sides of the backbone with shears and lift it out. Bag the backbone, neck and giblets and refrigerate. Flip the bird and press hard on the breastbone until it cracks and lies flat."
   },
   {
-   "title": "2 days ahead: salt",
-   "body": "Pat very dry. Loosen the skin over the breast and thighs with your fingers. Mix **2 Tbsp Diamond Crystal salt (or 1 Tbsp Morton kosher), 2 tsp baking powder** and **1 tsp pepper**. Put half under the skin on the meat and the rest over the underside and skin. Set on the rack over the sheet pan and refrigerate uncovered on the bottom shelf."
+   "title": "1–2 days ahead: salt",
+   "body": "Pat very dry. Loosen the skin over the breast and thighs with your fingers. Mix **2 Tbsp Diamond Crystal salt (or 1 Tbsp Morton kosher), 2 tsp baking powder** and **1 tsp pepper**. Put half under the skin on the meat and the rest over the underside and skin. Lay it skin side up on the sheet pan and refrigerate uncovered on the bottom shelf, at least overnight. Blot any liquid that collects."
   },
   {
    "title": "1 day ahead: stock",
@@ -81,11 +81,11 @@
   },
   {
    "title": "Roasting day: set up (2 hr 45 min before eating)",
-   "body": "Take out the herb butter to soften. Oven to 425°F, rack in the lower-middle. Lift the turkey and rack off the pan and wash the pan. Scatter **2 onions, 4 carrots** and **3 stalks celery**, all in chunks, with **1½ cups water**. The water keeps drippings from smoking."
+   "body": "Take out the herb butter to soften. Oven to 425°F, rack in the lower-middle. Move the turkey to a board and wash the pan. Cut **2 onions** into 1-inch-thick rounds, and **4 carrots** and **3 stalks celery** into long pieces. Lay them in a tight single layer as a bed for the turkey. Add **1½ cups water**. The water keeps drippings from smoking."
   },
   {
    "title": "Butter under the skin",
-   "body": "Push the herb butter under the skin over the breast and thighs. Pat the outside dry and rub with **1 Tbsp oil**; no more salt. Tuck the wing tips under. Set the rack over the vegetables."
+   "body": "Push the herb butter under the skin over the breast and thighs. Pat the outside dry and rub with **1 Tbsp oil**; no more salt. Tuck the wing tips under. Set the turkey skin side up on the vegetable bed, keeping the meat above the water."
   },
   {
    "title": "Roast (2 hr 15 min before eating)",
@@ -98,9 +98,9 @@
    "timerMin": 15
   },
   {
-   "title": "Rest 30 min",
-   "body": "Rest on a board, uncovered. Confirm the breast climbs to 165°F; if not, return it to the oven. The oven is free for reheating sides.",
-   "timerMin": 30
+   "title": "Rest 35–40 min",
+   "body": "Rest on a board, uncovered. This is when the dressing bakes. Confirm the breast climbs to 165°F; if not, return it to the oven. The oven is free for reheating sides.",
+   "timerMin": 35
   },
   {
    "title": "Gravy and carve",

@@ -248,7 +248,12 @@
   "street-corn-chicken-rice",
   "herb-butter-spatchcock-turkey",
   "salsa-chicken-black-beans",
-  "oven-pot-roast"
+  "oven-pot-roast",
+  "keema-matar",
+  "chopped-cheese-rice-cakes",
+  "turkey-dinner-sides",
+  "turkey-tortilla-soup",
+  "baked-beef-kofta-carrots"
  ],
  "plans": [
   "2026-10-14",
@@ -256,9 +261,10 @@
   "2026-10-31",
   "2026-11-09",
   "2026-11-15",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-30"
  ],
- "updated": "2026-12-06",
+ "updated": "2026-12-30",
  "freezer": true,
  "restock": true
 }

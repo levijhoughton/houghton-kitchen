@@ -1,0 +1,586 @@
+{
+ "label": "Dec 30 – Jan 7",
+ "startDate": "2026-12-30",
+ "nights": [
+  {
+   "date": "2026-12-30",
+   "day": "Wed",
+   "recipeId": "keema-matar",
+   "title": "Keema matar with basmati & raita",
+   "sizing": "2 + 3 lunches",
+   "leftovers": "lunches Thu–Sat"
+  },
+  {
+   "date": "2026-12-31",
+   "day": "Thu",
+   "recipeId": "sirloin-potatoes-broccoli",
+   "title": "Seared sirloin, potatoes & broccoli",
+   "sizing": "2 + 1 lunch",
+   "leftovers": "1 lunch"
+  },
+  {
+   "date": "2027-01-01",
+   "day": "Fri",
+   "recipeId": "cranberry-cake",
+   "title": "Cranberry cake (dessert)",
+   "sizing": "One 9×13 pan",
+   "leftovers": ""
+  },
+  {
+   "date": "2027-01-02",
+   "day": "Sat",
+   "recipeId": "chopped-cheese-rice-cakes",
+   "title": "Chopped cheese rice cakes & cucumber salad",
+   "sizing": "2 + 2 lunches",
+   "leftovers": "2 lunches"
+  },
+  {
+   "date": "2027-01-03",
+   "day": "Sun",
+   "recipeId": "turkey-dinner-sides",
+   "title": "Dressing, mash, cranberry sauce & green beans",
+   "sizing": "4 + leftovers",
+   "leftovers": "dinner Mon"
+  },
+  {
+   "date": "2027-01-03",
+   "day": "Sun",
+   "recipeId": "herb-butter-spatchcock-turkey",
+   "title": "Herb-butter turkey & gravy",
+   "sizing": "4 + leftovers",
+   "leftovers": "dinner Mon, soup Tue, rest to freeze"
+  },
+  {
+   "date": "2027-01-04",
+   "day": "Mon",
+   "recipeId": null,
+   "title": "Leftover turkey dinner",
+   "sizing": "2",
+   "leftovers": ""
+  },
+  {
+   "date": "2027-01-05",
+   "day": "Tue",
+   "recipeId": "turkey-tortilla-soup",
+   "title": "Turkey tortilla soup",
+   "sizing": "2 + 4 more bowls",
+   "leftovers": "lunch Wed, dinner Thu"
+  },
+  {
+   "date": "2027-01-06",
+   "day": "Wed",
+   "recipeId": "baked-beef-kofta-carrots",
+   "title": "Beef kofta, turmeric rice & cumin carrots",
+   "sizing": "4 portions",
+   "leftovers": ""
+  },
+  {
+   "date": "2027-01-07",
+   "day": "Thu",
+   "recipeId": null,
+   "title": "Leftovers",
+   "sizing": "2",
+   "leftovers": ""
+  }
+ ],
+ "todo": [
+  {
+   "date": "2026-12-30",
+   "when": "Today",
+   "what": "Thaw **1½ lb ground beef** in cold water. Move the **whole turkey** and **2 sirloins** to the fridge."
+  },
+  {
+   "date": "2027-01-02",
+   "when": "Fri night",
+   "what": "Move **1 lb ground beef** to the fridge for Saturday."
+  },
+  {
+   "date": "2027-01-02",
+   "when": "Saturday",
+   "what": "Once the **turkey** is thawed, spatchcock and salt it (first steps of its recipe)."
+  },
+  {
+   "date": "2027-01-03",
+   "when": "After dinner",
+   "what": "Set aside **1½ lb turkey** and the carcass for Tuesday's soup. Freeze what won't be eaten by Wednesday."
+  },
+  {
+   "date": "2027-01-05",
+   "when": "Tue morning",
+   "what": "Move **1½ lb ground beef** to the fridge for Wednesday."
+  }
+ ],
+ "notes": [],
+ "grocery": {
+  "stores": [
+   {
+    "name": "Walmart pickup",
+    "groups": [
+     {
+      "name": "Produce",
+      "items": [
+       {
+        "name": "Yellow onions",
+        "qty": "5 lb bag",
+        "for": [
+         "Wed",
+         "Sat",
+         "Sun",
+         "Tue",
+         "Jan 6"
+        ],
+        "note": "Need about 10."
+       },
+       {
+        "name": "Carrots, whole",
+        "qty": "4 lb (2 × 2 lb bags)",
+        "for": [
+         "Sun",
+         "Tue",
+         "Jan 6"
+        ],
+        "note": "Need 9 carrots plus 1½ lb."
+       },
+       {
+        "name": "Celery",
+        "qty": "1 bunch",
+        "for": [
+         "Sun"
+        ],
+        "note": "Need 8 stalks."
+       },
+       {
+        "name": "Broccoli florets",
+        "qty": "1 lb",
+        "for": [
+         "Thu"
+        ]
+       },
+       {
+        "name": "English cucumbers",
+        "qty": "3",
+        "for": [
+         "Wed",
+         "Sat"
+        ]
+       },
+       {
+        "name": "Jalapeños",
+        "qty": "2",
+        "for": [
+         "Wed",
+         "Tue"
+        ],
+        "note": "Beyond the 2 for the rice cakes."
+       },
+       {
+        "name": "Fresh ginger",
+        "qty": "1 small knob (2 in)",
+        "for": [
+         "Wed"
+        ]
+       },
+       {
+        "name": "Garlic, fresh",
+        "qty": "3 heads",
+        "for": [
+         "Wed",
+         "Sat",
+         "Sun",
+         "Tue",
+         "Jan 6"
+        ],
+        "note": "Or 1 head for the herb butter plus an 8 oz jar of minced."
+       },
+       {
+        "name": "Lemons",
+        "qty": "2",
+        "for": [
+         "Wed",
+         "Sun",
+         "Jan 6"
+        ]
+       },
+       {
+        "name": "Limes",
+        "qty": "2",
+        "for": [
+         "Tue"
+        ]
+       },
+       {
+        "name": "Orange",
+        "qty": "1",
+        "for": [
+         "Sun"
+        ]
+       },
+       {
+        "name": "Apple",
+        "qty": "1",
+        "for": [
+         "Sun"
+        ]
+       },
+       {
+        "name": "Cranberries, fresh or frozen",
+        "qty": "2 × 12 oz bags",
+        "for": [
+         "Fri",
+         "Sun"
+        ]
+       },
+       {
+        "name": "Flat-leaf parsley",
+        "qty": "1 bunch",
+        "for": [
+         "Sun",
+         "Jan 6"
+        ],
+        "note": "Keep the stems in a jar of water in the fridge."
+       },
+       {
+        "name": "Poultry herb blend (sage, thyme, rosemary)",
+        "qty": "2 packs",
+        "for": [
+         "Sun"
+        ],
+        "note": "Need 3 Tbsp sage, 2 Tbsp thyme, 1 tsp rosemary."
+       }
+      ]
+     },
+     {
+      "name": "Meat",
+      "items": [
+       {
+        "name": "Pork sausage, breakfast or mild Italian",
+        "qty": "1 lb",
+        "for": [
+         "Sun"
+        ]
+       }
+      ]
+     },
+     {
+      "name": "Dairy",
+      "items": [
+       {
+        "name": "Plain nonfat Greek yogurt",
+        "qty": "32 oz tub",
+        "for": [
+         "Wed",
+         "Sun",
+         "Tue",
+         "Jan 6"
+        ],
+        "note": "Need 3½ cups."
+       },
+       {
+        "name": "Monterey Jack, shredded",
+        "qty": "8 oz bag",
+        "for": [
+         "Tue"
+        ],
+        "note": "Need ¾ cup."
+       },
+       {
+        "name": "Eggs",
+        "qty": "5",
+        "for": [
+         "Fri",
+         "Sun"
+        ],
+        "note": "Skip if you have them."
+       },
+       {
+        "name": "Whipped cream",
+        "qty": "1 can",
+        "for": [
+         "Fri"
+        ],
+        "note": "Optional, for the cake."
+       }
+      ]
+     },
+     {
+      "name": "Frozen",
+      "items": [
+       {
+        "name": "Peas",
+        "qty": "1 × 12 oz bag",
+        "for": [
+         "Wed"
+        ]
+       },
+       {
+        "name": "Green beans, steam-in-bag",
+        "qty": "2 × 12 oz bags",
+        "for": [
+         "Sun"
+        ]
+       },
+       {
+        "name": "Corn",
+        "qty": "1 × 12 oz bag",
+        "for": [
+         "Tue"
+        ],
+        "note": "Need 2 cups. Skip if your open bag has it."
+       }
+      ]
+     },
+     {
+      "name": "Pantry",
+      "items": [
+       {
+        "name": "Basmati rice",
+        "qty": "2 lb bag",
+        "for": [
+         "Wed"
+        ],
+        "note": "Need 1½ cups."
+       },
+       {
+        "name": "Crushed tomatoes",
+        "qty": "1 × 15 oz can",
+        "for": [
+         "Wed"
+        ]
+       },
+       {
+        "name": "Fire-roasted diced tomatoes",
+        "qty": "1 × 28 oz can",
+        "for": [
+         "Tue"
+        ],
+        "note": "Or 2 × 14.5 oz."
+       },
+       {
+        "name": "Tomato paste",
+        "qty": "1 small can or tube",
+        "for": [
+         "Wed"
+        ],
+        "note": "Need 1 Tbsp."
+       },
+       {
+        "name": "Black beans",
+        "qty": "2 × 15 oz cans",
+        "for": [
+         "Tue"
+        ]
+       },
+       {
+        "name": "Low-sodium chicken broth",
+        "qty": "3 × 32 oz cartons",
+        "for": [
+         "Sat",
+         "Sun"
+        ],
+        "note": "Need 8¾ cups."
+       },
+       {
+        "name": "Dried ancho chiles",
+        "qty": "1 small bag",
+        "for": [
+         "Tue"
+        ],
+        "note": "Need 2."
+       },
+       {
+        "name": "Corn tortillas",
+        "qty": "1 small pack",
+        "for": [
+         "Tue"
+        ],
+        "note": "Need 8."
+       },
+       {
+        "name": "Sourdough or country bread",
+        "qty": "2 loaves, or 1 of 1½ lb",
+        "for": [
+         "Sun",
+         "Jan 6"
+        ],
+        "note": "Need 1 lb plus 2 slices."
+       },
+       {
+        "name": "Pecans",
+        "qty": "⅔ cup",
+        "for": [
+         "Fri"
+        ]
+       },
+       {
+        "name": "Baking powder",
+        "qty": "1 container",
+        "for": [
+         "Sun",
+         "Restock"
+        ]
+       },
+       {
+        "name": "GU energy gels",
+        "qty": "2",
+        "for": [
+         "Restock"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Asian market",
+    "groups": [
+     {
+      "name": "Refrigerated or frozen",
+      "items": [
+       {
+        "name": "Cylinder rice cakes (tteok)",
+        "qty": "1 lb",
+        "for": [
+         "Sat"
+        ],
+        "note": "Check Walmart's refrigerated section first."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Costco",
+    "groups": [
+     {
+      "name": "Extras",
+      "items": [
+       {
+        "name": "Butter, unsalted",
+        "qty": "1 pack",
+        "for": [
+         "Fri",
+         "Sun",
+         "Restock"
+        ],
+        "note": "This week uses about 1¼ lb."
+       },
+       {
+        "name": "Ground turkey",
+        "qty": "1 pack",
+        "for": [
+         "Restock"
+        ]
+       },
+       {
+        "name": "Contact lens cleaning solution",
+        "qty": "1 pack",
+        "for": [
+         "Restock"
+        ]
+       },
+       {
+        "name": "Greek yogurt singles",
+        "qty": "1 case",
+        "for": [
+         "Restock"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "pantry": [
+   {
+    "name": "Garam masala",
+    "qty": "1 Tbsp",
+    "note": "Tonight. Buy fresh if it has faded."
+   },
+   {
+    "name": "Cumin seeds",
+    "qty": "1½ tsp",
+    "note": "Tonight."
+   },
+   {
+    "name": "Cinnamon stick",
+    "qty": "1",
+    "note": "Tonight. Or ¼ tsp ground."
+   },
+   {
+    "name": "Turmeric",
+    "qty": "1¼ tsp"
+   },
+   {
+    "name": "Ground coriander",
+    "qty": "5 tsp"
+   },
+   {
+    "name": "Ground cumin",
+    "qty": "~6 tsp"
+   },
+   {
+    "name": "Paprika",
+    "qty": "2½ tsp"
+   },
+   {
+    "name": "Cayenne",
+    "qty": "¼ tsp"
+   },
+   {
+    "name": "Bay leaves",
+    "qty": "4"
+   },
+   {
+    "name": "Allspice",
+    "qty": "½ tsp"
+   },
+   {
+    "name": "Dried oregano",
+    "qty": "1 tsp"
+   },
+   {
+    "name": "Garlic powder",
+    "qty": "1 tsp"
+   },
+   {
+    "name": "Almond extract",
+    "qty": "1 tsp",
+    "note": "For the cake."
+   },
+   {
+    "name": "Sugar",
+    "qty": "~3 cups"
+   },
+   {
+    "name": "All-purpose flour",
+    "qty": "~2½ cups"
+   },
+   {
+    "name": "Milk",
+    "qty": "~2 cups"
+   },
+   {
+    "name": "Potatoes",
+    "qty": "4 lb",
+    "note": "1½ lb Thursday, 2½ lb Sunday."
+   },
+   {
+    "name": "Calrose rice",
+    "qty": "1⅓ cups dry"
+   },
+   {
+    "name": "Kosher salt",
+    "qty": "~⅓ cup"
+   },
+   {
+    "name": "Neutral and olive oil",
+    "qty": "~½ cup total"
+   },
+   {
+    "name": "Rice cake ingredients",
+    "qty": "for Saturday",
+    "note": "2 jalapeños, 5 slices American cheese, 1 oz parmesan, ½ cup panko, 2 scallions, gochujang, gochugaru, smoked paprika, soy sauce, rice vinegar, sesame oil."
+   }
+  ]
+ }
+}

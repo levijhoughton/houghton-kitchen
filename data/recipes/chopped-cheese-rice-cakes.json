@@ -1,0 +1,123 @@
+{
+ "name": "Nowon-Style Chopped Cheese Rice Cakes",
+ "cuisine": "Korean-American",
+ "category": "Mains",
+ "protein": "Beef",
+ "collection": "weekly",
+ "subtitle": "Seared tteok in a spiced beef and American cheese sauce, with soy-pickled jalapeños and a cucumber salad",
+ "servings": 4,
+ "servingUnit": "portions",
+ "yields": "2 dinners + 2 lunches",
+ "time": "~45 min, ~35 hands-on",
+ "equipment": "12-inch or larger nonstick skillet",
+ "macros": {
+  "basis": "per portion, 1 of 4",
+  "kcal": 750,
+  "protein": 36,
+  "carbs": 82,
+  "fat": 30,
+  "fiber": 4,
+  "portion": "About 1¾ cups rice cakes and beef, plus 1 cup cucumber salad.",
+  "note": "Rough estimate from standard nutrition values for the listed amounts, not a lab number."
+ },
+ "before": [
+  "**1 lb ground beef** thawed in the fridge.",
+  "If the rice cakes are refrigerated or frozen, soak them in warm water 20 min and pat very dry; wet ones stick and spatter."
+ ],
+ "notes": "A home version of the East Village dish; the American cheese sauce is a reconstruction. It uses more beef than the restaurant style and a lean grind, so the milk, butter and cheese carry the richness. Rice cakes firm up in the fridge and soften again when reheated with liquid.",
+ "ingredients": [
+  {
+   "group": "Soy-pickled jalapeños",
+   "items": [
+    "2 jalapeños",
+    "3 Tbsp soy sauce",
+    "3 Tbsp rice vinegar",
+    "1 Tbsp sugar",
+    "2 Tbsp water"
+   ]
+  },
+  {
+   "group": "Cucumber salad",
+   "items": [
+    "2 English cucumbers",
+    "½ tsp kosher salt",
+    "1 Tbsp rice vinegar",
+    "2 tsp toasted sesame oil",
+    "1 tsp sugar"
+   ]
+  },
+  {
+   "group": "Rice cakes and sauce",
+   "items": [
+    "1 lb cylinder rice cakes (tteok)",
+    "1 Tbsp neutral oil",
+    "1 lb ground beef 93/7",
+    "1 yellow onion",
+    "4 cloves garlic",
+    "1½ tsp gochugaru",
+    "¾ tsp smoked paprika",
+    "½ tsp black pepper",
+    "1½ Tbsp gochujang",
+    "1½ Tbsp soy sauce",
+    "1 cup whole milk",
+    "¾ cup chicken broth",
+    "1 Tbsp butter",
+    "5 slices American cheese"
+   ]
+  },
+  {
+   "group": "Topping",
+   "items": [
+    "½ cup panko",
+    "1 Tbsp butter",
+    "1 oz grated parmesan",
+    "2 scallions"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "PREP 1: Pickles and rice cakes",
+   "body": "Slice **2 jalapeños** thin and cover with **3 Tbsp soy sauce, 3 Tbsp rice vinegar, 1 Tbsp sugar** and **2 Tbsp water**. Soak **1 lb rice cakes** in warm water for **20 min** if they were cold, then dry very well.",
+   "timerMin": 20
+  },
+  {
+   "title": "PREP 2: Cucumbers",
+   "body": "Slice **2 cucumbers** and toss with **½ tsp salt**. Just before serving, drain and dress with **1 Tbsp rice vinegar, 2 tsp sesame oil** and **1 tsp sugar**."
+  },
+  {
+   "title": "PREP 3: Sauce ingredients",
+   "body": "Dice **1 onion**. Mince **4 cloves garlic** into a cup with **1½ tsp gochugaru, ¾ tsp smoked paprika** and **½ tsp pepper**. In a second cup: **1½ Tbsp gochujang + 1½ Tbsp soy sauce**. Measure **1 cup milk + ¾ cup broth** together. Slice **2 scallions**. Unwrap **5 slices cheese**."
+  },
+  {
+   "title": "COOK 1: Toast the panko",
+   "body": "Skillet over medium. Melt **1 Tbsp butter**, add **½ cup panko**, and stir **2–3 min** until golden. Tip into a bowl and wipe the pan."
+  },
+  {
+   "title": "COOK 2: Sear the rice cakes",
+   "body": "Medium-high, **1 Tbsp oil**. Spread the rice cakes in one layer and sear **5–6 min**, turning, until blistered. Set aside.",
+   "timerMin": 6
+  },
+  {
+   "title": "COOK 3: Beef and onion",
+   "body": "Press in **1 lb beef** and leave **3 min** to brown. Add the onion and chop everything into fine crumbles, **5 min**. Add the garlic cup and stir **1 min**.",
+   "timerMin": 3
+  },
+  {
+   "title": "COOK 4: Build the sauce",
+   "body": "Stir in the gochujang cup for **30 sec**, then the milk and broth and **1 Tbsp butter**. Bring to a gentle simmer, not a hard boil. Lower the heat and melt in **5 slices cheese**, one at a time."
+  },
+  {
+   "title": "COOK 5: Finish",
+   "body": "Return the rice cakes and simmer **4–5 min**, stirring, until they're chewy-tender and the sauce clings.",
+   "timerMin": 4
+  },
+  {
+   "title": "Serve",
+   "body": "Top with **1 oz parmesan**, drained jalapeños, the panko and scallions. Cucumber salad on the side."
+  }
+ ],
+ "after": [
+  "Pack 2 lunches with the panko and cucumbers separate. Reheat with a splash of milk or water so the rice cakes soften."
+ ]
+}

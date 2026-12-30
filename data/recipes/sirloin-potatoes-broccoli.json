@@ -22,14 +22,15 @@
  },
  "before": [
   "Start **~45 min** before dinner.",
-  "Salt the steak as soon as you turn on the oven. The extra 30 min seasons it through and dries the surface for a better crust."
+  "Salt the steak as soon as you turn on the oven. The extra 30 min seasons it through and dries the surface for a better crust.",
+  "For thinner steaks, sear 2–3 min per side and go by temperature. Sear two in batches if they'd crowd the pan."
  ],
  "notes": "The broccoli joins the potatoes partway through so both finish together on one pan. Pull the steak at 125–130°F for medium-rare; it rises a few degrees while it rests. USDA's minimum for steak is 145°F with a 3-minute rest.",
  "ingredients": [
   {
    "group": "Steak",
    "items": [
-    "1¼ lb top sirloin, one 1¼-inch-thick steak",
+    "1¼ lb top sirloin, 1 thick steak or 2 smaller ones",
     "1 tsp kosher salt",
     "½ tsp black pepper",
     "1 tsp neutral oil"
@@ -38,7 +39,7 @@
   {
    "group": "Potatoes",
    "items": [
-    "1½ lb baby potatoes",
+    "1½ lb baby potatoes, or larger potatoes cut into 1-inch chunks",
     "1 Tbsp olive oil",
     "¾ tsp kosher salt",
     "¼ tsp black pepper",
@@ -61,7 +62,7 @@
   },
   {
    "title": "Potatoes in",
-   "body": "Halve **1½ lb baby potatoes**. In a large bowl, toss with **1 Tbsp olive oil + ¾ tsp salt + ¼ tsp pepper + 1 tsp garlic powder**. Spread on the hot pan, cut sides down. Roast **20 min**.",
+   "body": "Halve **1½ lb baby potatoes** (or cut larger ones into 1-inch chunks). In a large bowl, toss with **1 Tbsp olive oil + ¾ tsp salt + ¼ tsp pepper + 1 tsp garlic powder**. Spread on the hot pan, cut sides down. Roast **20 min**.",
    "timerMin": 20
   },
   {

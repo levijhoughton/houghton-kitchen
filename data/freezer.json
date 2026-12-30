@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-30",
  "items": [
   {
    "name": "Chicken breasts",
-   "amount": "plenty",
-   "note": "1½ lb comes out Thu Dec 10; 1¾ lb goes in the salsa chicken bag by Dec 12."
+   "amount": "~6–7 lb",
+   "note": "1¾ lb is for the salsa chicken; its other ingredients are on hand."
   },
   {
    "name": "Chicken tenderloins",
@@ -12,32 +12,26 @@
   },
   {
    "name": "Ground beef, 93/7",
-   "amount": "plenty",
-   "note": "1½ lb comes out Sun Dec 6."
+   "amount": "~4 lb",
+   "note": "All planned: 1½ lb Dec 30, 1 lb Jan 2, 1½ lb Jan 6."
   },
   {
    "name": "Ground turkey, 1.7 lb packages",
-   "amount": "plenty",
-   "note": "1 package comes out Mon Dec 7."
+   "amount": "check"
   },
   {
    "name": "Sirloin steaks",
-   "amount": "2"
-  },
-  {
-   "name": "Beef chuck roast",
-   "amount": "1",
-   "note": "Comes out Fri Dec 11."
+   "amount": "2",
+   "note": "Both come out Dec 30."
   },
   {
    "name": "Whole turkey, ~12 lb",
    "amount": "1",
-   "note": "11.4 lb, contains up to 4% solution (salt lightly)."
+   "note": "11.4 lb, contains up to 4% solution (salt lightly). Comes out Dec 30."
   },
   {
    "name": "Hoagie rolls",
-   "amount": "plenty",
-   "note": "5 come out Dec 7."
+   "amount": "check"
   },
   {
    "name": "Pork butt, raw",

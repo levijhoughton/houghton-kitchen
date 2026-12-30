@@ -1,0 +1,106 @@
+{
+ "name": "Baked Beef Kofta with Rice & Cumin Carrots",
+ "cuisine": "Middle Eastern",
+ "category": "Mains",
+ "protein": "Beef",
+ "collection": "weekly",
+ "subtitle": "Spiced kofta and roasted carrots on one sheet pan, with turmeric rice and garlic yogurt",
+ "servings": 4,
+ "servingUnit": "portions",
+ "yields": "4 portions",
+ "time": "~55 min, ~30 hands-on",
+ "equipment": "1 rimmed sheet pan, rice cooker, box grater, thermometer",
+ "macros": {
+  "basis": "per portion, 1 of 4",
+  "kcal": 690,
+  "protein": 47,
+  "carbs": 78,
+  "fat": 20,
+  "fiber": 7,
+  "portion": "3 kofta, ¾–1 cup rice, about 1 cup carrots and ¼ cup garlic yogurt.",
+  "note": "Rough estimate from standard nutrition values for the listed amounts, not a lab number."
+ },
+ "before": [
+  "**1½ lb ground beef** thawed in the fridge."
+ ],
+ "notes": "Kofta is traditionally made with fattier meat over a grill. With lean beef, soaked bread and grated onion hold in the moisture, and a hot oven plus a short broil gives the browning. Pull them at 160°F; past that they dry out quickly.",
+ "ingredients": [
+  {
+   "group": "Carrots",
+   "items": [
+    "1½ lb carrots",
+    "1 Tbsp olive oil",
+    "1 tsp ground cumin",
+    "½ tsp kosher salt"
+   ]
+  },
+  {
+   "group": "Rice",
+   "items": [
+    "1⅓ cups calrose or basmati rice, dry",
+    "½ tsp turmeric",
+    "½ tsp kosher salt"
+   ]
+  },
+  {
+   "group": "Kofta",
+   "items": [
+    "1½ lb ground beef 93/7",
+    "2 slices bread, crusts off",
+    "3 Tbsp milk",
+    "½ yellow onion",
+    "3 cloves garlic",
+    "½ cup chopped parsley",
+    "2 tsp ground cumin",
+    "2 tsp ground coriander",
+    "1 tsp paprika",
+    "½ tsp cinnamon",
+    "½ tsp allspice",
+    "¾ tsp black pepper",
+    "1½ tsp kosher salt",
+    "1 Tbsp olive oil"
+   ]
+  },
+  {
+   "group": "Garlic yogurt",
+   "items": [
+    "1 cup plain Greek yogurt",
+    "1 small clove garlic",
+    "1 Tbsp lemon juice",
+    "¼ tsp kosher salt"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Oven and rice on",
+   "body": "Oven to 425°F. Rinse **1⅓ cups rice** and start the rice cooker with **½ tsp turmeric** and **½ tsp salt**."
+  },
+  {
+   "title": "Carrots in",
+   "body": "Cut **1½ lb carrots** into ½-inch-thick sticks. On the sheet pan, toss with **1 Tbsp oil, 1 tsp cumin** and **½ tsp salt**. Roast **15 min**.",
+   "timerMin": 15
+  },
+  {
+   "title": "Mix the kofta",
+   "body": "Mash **2 slices bread** with **3 Tbsp milk** to a paste. Grate in **½ onion** with its juice. Add **3 cloves garlic** (minced), **½ cup parsley, 2 tsp cumin, 2 tsp coriander, 1 tsp paprika, ½ tsp cinnamon, ½ tsp allspice, ¾ tsp pepper** and **1½ tsp salt**. Mix in **1½ lb beef** by hand just until sticky. Shape **12 logs**, about 1 inch thick."
+  },
+  {
+   "title": "Kofta in",
+   "body": "Stir the carrots and push them to one side. Set the kofta on the other side and brush with **1 Tbsp oil**. Roast **10–12 min**.",
+   "timerMin": 10
+  },
+  {
+   "title": "Garlic yogurt",
+   "body": "Stir **1 cup yogurt**, **1 clove garlic** (grated), **1 Tbsp lemon juice** and **¼ tsp salt**."
+  },
+  {
+   "title": "Broil",
+   "body": "Broil **2–3 min**, watching closely, until browned and the centers read 160°F. Rest **3 min** and serve over the rice with the carrots and yogurt.",
+   "timerMin": 2
+  }
+ ],
+ "after": [
+  "Leftovers keep 3–4 days. Reheat covered with a splash of water."
+ ]
+}

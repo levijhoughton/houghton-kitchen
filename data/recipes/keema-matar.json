@@ -1,0 +1,142 @@
+{
+ "name": "Keema Matar",
+ "cuisine": "Indian",
+ "category": "Mains",
+ "protein": "Beef",
+ "collection": "weekly",
+ "subtitle": "Spiced ground beef and peas in a thick browned-onion masala, with basmati and cucumber raita",
+ "servings": 5,
+ "servingUnit": "portions",
+ "yields": "2 dinners + 3 lunches",
+ "time": "~65 min, ~40 hands-on",
+ "equipment": "12-inch or larger deep skillet with a lid, rice cooker",
+ "macros": {
+  "basis": "per portion, 1 of 5",
+  "kcal": 650,
+  "protein": 43,
+  "carbs": 75,
+  "fat": 18,
+  "fiber": 8,
+  "portion": "About 1¼ cups keema, ¾ cup cooked rice and a heaping ⅓ cup raita.",
+  "note": "Rough estimate from standard nutrition values for the listed amounts, not a lab number."
+ },
+ "before": [
+  "**1½ lb ground beef** thawed. From frozen: sealed bag in cold water, changed every 30 min, about 1–1½ hr.",
+  "Smell the garam masala. If it isn't strongly fragrant, replace it; it carries the dish."
+ ],
+ "notes": "Three things make this taste like more than spiced beef: onions taken to a real deep brown, the tomato masala cooked until it's jammy and the fat separates, and a second dose of garam masala at the end. Don't rush the first two. The finished keema should cling to the rice, not pool. Paprika plus cayenne stands in for Kashmiri chile powder; use 1½ tsp Kashmiri in place of both if you have it.",
+ "ingredients": [
+  {
+   "group": "Keema",
+   "items": [
+    "1½ lb ground beef 93/7",
+    "1 Tbsp neutral oil",
+    "2 Tbsp butter or ghee",
+    "2 large yellow onions",
+    "8 cloves garlic (or 2½ Tbsp jarred minced)",
+    "2-inch knob ginger",
+    "1 serrano or jalapeño",
+    "1 Tbsp tomato paste",
+    "1 × 15 oz can crushed tomatoes",
+    "¾ cup water",
+    "2½ cups frozen peas (12 oz bag)",
+    "½ cup plain Greek yogurt",
+    "1 Tbsp lemon juice",
+    "1¾ tsp kosher salt"
+   ]
+  },
+  {
+   "group": "Whole spices",
+   "items": [
+    "1½ tsp cumin seeds",
+    "1 cinnamon stick",
+    "2 bay leaves"
+   ]
+  },
+  {
+   "group": "Ground spices",
+   "items": [
+    "1 Tbsp ground coriander",
+    "1 tsp ground cumin",
+    "¾ tsp turmeric",
+    "1½ tsp paprika",
+    "¼ tsp cayenne",
+    "1 Tbsp garam masala, divided"
+   ]
+  },
+  {
+   "group": "Rice and raita",
+   "items": [
+    "1½ cups basmati rice, dry",
+    "1 English cucumber",
+    "1 cup plain Greek yogurt",
+    "¼ tsp ground cumin",
+    "¼ tsp kosher salt"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "PREP 1: Onions and aromatics",
+   "body": "Finely dice **2 large onions** into one bowl. In a second bowl: mince **8 cloves garlic**, grate **2 inches ginger**, and finely chop **1 serrano** (seed it for less heat)."
+  },
+  {
+   "title": "PREP 2: Spice cups",
+   "body": "Cup 1, whole: **1½ tsp cumin seeds, 1 cinnamon stick, 2 bay leaves**. Cup 2, ground: **1 Tbsp coriander, 1 tsp cumin, ¾ tsp turmeric, 1½ tsp paprika, ¼ tsp cayenne, 2 tsp garam masala**. Cup 3, for the end: **1 tsp garam masala**."
+  },
+  {
+   "title": "PREP 3: Rice and staging",
+   "body": "Rinse **1½ cups basmati** until the water runs mostly clear and start the rice cooker. Set within reach: beef, both bowls, spice cups, **1 Tbsp tomato paste**, opened **1 × 15 oz can tomatoes**, **¾ cup water**, **2½ cups peas**, **½ cup yogurt**, **1 Tbsp lemon juice**, salt."
+  },
+  {
+   "title": "COOK 1: Brown the beef hard",
+   "body": "Skillet over medium-high with **1 Tbsp oil**. Press in **1½ lb beef** as one slab and sprinkle with **¾ tsp salt**. Leave it **4–5 min** until the bottom is deeply brown. Break into small crumbles and cook **2 min** more. Move the beef and its juices to a bowl.",
+   "timerMin": 5
+  },
+  {
+   "title": "COOK 2: Whole spices",
+   "body": "Lower to medium. Melt **2 Tbsp butter**, add cup 1, and sizzle **30–45 sec** until the cumin smells nutty and darkens slightly."
+  },
+  {
+   "title": "COOK 3: Brown the onions",
+   "body": "Add the onions and **½ tsp salt**. Cook over medium to medium-high, stirring often, **12–15 min**, until they are evenly deep golden brown. When the pan starts to scorch, add a splash of water and scrape. Pale onions make a flat keema, so go by color.",
+   "timerMin": 12
+  },
+  {
+   "title": "COOK 4: Aromatics and spices",
+   "body": "Add the garlic bowl and stir **1–2 min** until the raw smell is gone. Stir in **1 Tbsp tomato paste**, cup 2, and a splash of water so the spices fry without burning. Stir **1 min**."
+  },
+  {
+   "title": "COOK 5: Cook down the tomatoes",
+   "body": "Add **1 × 15 oz can crushed tomatoes** and **½ tsp salt**. Cook **6–8 min**, stirring often, until jammy, darker, and a spoon leaves a trail with fat showing at the edges.",
+   "timerMin": 7
+  },
+  {
+   "title": "COOK 6: Simmer",
+   "body": "Return the beef and juices with **¾ cup water**. Cover and simmer on low **12 min**. Use this time for the raita.",
+   "timerMin": 12
+  },
+  {
+   "title": "Raita, during the simmer",
+   "body": "Grate **1 cucumber** on the large holes, squeeze it dry, and stir into **1 cup yogurt** with **¼ tsp cumin** and **¼ tsp salt**."
+  },
+  {
+   "title": "COOK 7: Peas and reduce",
+   "body": "Uncover, add **2½ cups frozen peas**, and simmer **3–5 min** until the peas are hot and the sauce clings to the meat.",
+   "timerMin": 4
+  },
+  {
+   "title": "COOK 8: Finish off the heat",
+   "body": "Turn off the heat and wait **5 min** so the yogurt doesn't curdle. Remove the cinnamon stick and bay leaves. Stir in **½ cup yogurt**, cup 3 (**1 tsp garam masala**) and **1 Tbsp lemon juice**. Taste: flat means more salt, dull means more lemon.",
+   "timerMin": 5
+  }
+ ],
+ "after": [
+  "Pack 3 lunches: keema over rice, raita in a separate cup. It tastes better the next day.",
+  "Keeps 3–4 days in the fridge; the keema (without rice or raita) freezes well."
+ ],
+ "source": {
+  "label": "Technique informed by America's Test Kitchen's keema; amounts and method rewritten",
+  "url": "https://www.americastestkitchen.com/cooksillustrated/recipes/13684-keema-garam-masala-spiced-ground-beef"
+ }
+}

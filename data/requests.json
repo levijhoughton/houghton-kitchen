@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-30",
  "items": [
   {
    "name": "Recipe inspiration: Adam Wolfe Fitness channel",
@@ -7,14 +7,9 @@
    "added": "2026-11-29"
   },
   {
-   "name": "Use up the beef on hand: 2 sirloin steaks",
-   "note": "In freezer.json. 1 to 2 red-meat meals per week. The sliced beef (Dec 7) and chuck roast (Dec 13) are planned.",
-   "added": "2026-12-01"
-  },
-  {
-   "name": "Roast the whole turkey (~12 lb, frozen)",
-   "note": "Plan it for a Sunday dinner; no set date. Add a thaw reminder several days ahead.",
-   "added": "2026-12-01"
+   "name": "Lomo saltado (Peruvian sirloin stir-fry with fries and rice)",
+   "note": "For a Sunday with sirloin on hand and plenty of time.",
+   "added": "2026-12-30"
   }
  ]
 }
