@@ -20,6 +20,16 @@
    "name": "Ground turkey",
    "qty": "1 pack",
    "store": "Costco"
+  },
+  {
+   "name": "Contact lens cleaning solution",
+   "qty": "1 pack",
+   "store": "Costco"
+  },
+  {
+   "name": "Greek yogurt singles",
+   "qty": "1 case",
+   "store": "Costco"
   }
  ]
 }
