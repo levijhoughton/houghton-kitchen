@@ -29,9 +29,9 @@
   {
    "date": "2027-01-01",
    "day": "Fri",
-   "recipeId": "cranberry-cake",
-   "title": "Cranberry cake (dessert)",
-   "sizing": "One 9×13 pan",
+   "recipeId": "key-lime-pie",
+   "title": "Key lime pie (dessert)",
+   "sizing": "One 9-inch pie",
    "leftovers": ""
   },
   {
@@ -214,14 +214,6 @@
         ]
        },
        {
-        "name": "Cranberries, fresh or frozen",
-        "qty": "2 × 12 oz bags",
-        "for": [
-         "Fri",
-         "Sun"
-        ]
-       },
-       {
         "name": "Flat-leaf parsley",
         "qty": "2 bunches",
         "for": [
@@ -304,7 +296,7 @@
          "Fri",
          "Sun"
         ],
-        "note": "Need 10."
+        "note": "Need 8. Pasteurized if you find them."
        },
        {
         "name": "Whipped cream",
@@ -313,7 +305,7 @@
          "Thu",
          "Fri"
         ],
-        "note": "For the flan and cake."
+        "note": "For the flan and pie."
        },
        {
         "name": "Whole milk",
@@ -333,6 +325,13 @@
          "Thu"
         ],
         "note": "About 1 inch thick, not sliced."
+       },
+       {
+        "name": "Cream cheese",
+        "qty": "8 oz brick",
+        "for": [
+         "Fri"
+        ]
        }
       ]
      },
@@ -411,13 +410,6 @@
         "note": "Need 1 lb plus 5 slices."
        },
        {
-        "name": "Pecans",
-        "qty": "⅔ cup",
-        "for": [
-         "Fri"
-        ]
-       },
-       {
         "name": "Baking powder",
         "qty": "1 container",
         "for": [
@@ -447,6 +439,36 @@
          "Restock",
          "Sun",
          "Tue"
+        ]
+       },
+       {
+        "name": "Sweetened condensed milk",
+        "qty": "1 × 14 oz can",
+        "for": [
+         "Fri"
+        ]
+       },
+       {
+        "name": "Key lime juice",
+        "qty": "1 bottle",
+        "for": [
+         "Fri"
+        ],
+        "note": "Need ⅓ cup."
+       },
+       {
+        "name": "Graham crackers or crumbs",
+        "qty": "1 box",
+        "for": [
+         "Fri"
+        ],
+        "note": "Need 1½ cups crumbs, about 10–12 full sheets."
+       },
+       {
+        "name": "Whole-berry cranberry sauce",
+        "qty": "1 × 14 oz can",
+        "for": [
+         "Sun"
         ]
        }
       ]
@@ -557,17 +579,12 @@
     "qty": "1 tsp"
    },
    {
-    "name": "Almond extract",
-    "qty": "1 tsp",
-    "note": "For the cake."
-   },
-   {
     "name": "Sugar",
-    "qty": "~4½ cups"
+    "qty": "~2 cups"
    },
    {
     "name": "All-purpose flour",
-    "qty": "~2½ cups"
+    "qty": "~½ cup"
    },
    {
     "name": "Potatoes",
@@ -602,6 +619,10 @@
    {
     "name": "Vanilla",
     "qty": "2 tsp"
+   },
+   {
+    "name": "Brown sugar",
+    "qty": "1 Tbsp"
    }
   ]
  }
