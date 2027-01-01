@@ -5,39 +5,77 @@
  "collection": "family",
  "servings": 1,
  "servingUnit": "pie",
- "time": "~4 hr 30 min, ~20 min hands-on (mostly chilling; estimated)",
+ "time": "~6 hr, ~25 min hands-on (the rest is baking, cooling and chilling)",
  "ingredients": [
-  {
-   "group": "Filling",
-   "items": [
-    "8 oz cream cheese",
-    "1 can sweetened condensed milk",
-    "1 egg",
-    "⅓ cup key lime juice"
-   ]
-  },
   {
    "group": "Homemade graham cracker crust",
    "items": [
-    "1½ cups graham cracker crumbs",
+    "1½ cups graham cracker crumbs (10–12 full sheets)",
     "2 Tbsp sugar",
     "1 Tbsp brown sugar",
     "7 Tbsp melted butter"
+   ]
+  },
+  {
+   "group": "Filling",
+   "items": [
+    "8 oz cream cheese (full-fat brick)",
+    "1 can sweetened condensed milk (14 oz; not evaporated milk)",
+    "1 egg (large)",
+    "⅓ cup key lime juice (bottled is fine)"
    ]
   }
  ],
  "steps": [
   {
-   "title": "Blend the filling",
-   "body": "Blend together: **8 oz cream cheese**, **1 can sweetened condensed milk**, **1 egg** and **⅓ cup key lime juice**."
+   "title": "Soften the cream cheese, heat the oven",
+   "body": "Cut **8 oz cream cheese** into small cubes and leave them in a large mixing bowl on the counter while you make the crust. Set **1 egg** out too. Heat the oven to 350°F with a rack in the middle. The cream cheese is ready when a finger sinks in with no resistance. Still firm after the crust is done? Microwave it in 10-second bursts. Cold cream cheese is what makes a lumpy filling."
   },
   {
-   "title": "Fill and chill",
-   "body": "Pour into a prepared or homemade graham cracker pie crust (**1½ cups graham cracker crumbs**, **2 Tbsp sugar**, **1 Tbsp brown sugar**, **7 Tbsp melted butter**), and chill."
+   "title": "Mix the crust",
+   "body": "Crush graham crackers to fine, sandy crumbs in a food processor, or in a zip bag with a rolling pin. Measure **1½ cups graham cracker crumbs** into a bowl. Stir in **2 Tbsp sugar** and **1 Tbsp brown sugar**, breaking up any lumps. Pour in **7 Tbsp melted butter** and stir with a fork until every crumb is damp. It should look like wet sand and hold together when squeezed."
+  },
+  {
+   "title": "Press the crust",
+   "body": "Tip the crumbs into a 9-inch pie plate. Press them up the sides first, then across the bottom, using the flat base of a measuring cup. Pack it firmly and evenly, including the corner where the side meets the bottom; loose crumbs are why crusts fall apart when sliced."
+  },
+  {
+   "title": "Bake the crust",
+   "body": "Bake at 350°F for 8–10 min, until it smells toasty and the edge is slightly darker. If the sides slumped, press them back up with the measuring cup while hot. Cool on the counter for about 15 min while you make the filling. Leave the oven on.",
+   "timerMin": 8
+  },
+  {
+   "title": "Beat the cream cheese smooth",
+   "body": "With a hand or stand mixer on medium, beat the softened **8 oz cream cheese** by itself until completely smooth, 1–2 min. Scrape down the bowl. Get every lump out now; they won't come out once the liquids go in."
+  },
+  {
+   "title": "Add the milk, then lime, then egg",
+   "body": "Scrape down the bowl after each one. First, pour in **1 can sweetened condensed milk** slowly, beating on medium-low until smooth, about 1 min. Next, pour in **⅓ cup key lime juice** slowly on low; it will start to thicken. Last, add **1 egg** and mix on low just until it disappears. Overbeating the egg whips in air, which makes the top puff and crack."
+  },
+  {
+   "title": "Fill and bake",
+   "body": "Pour the filling into the crust and smooth the top. Tap the plate on the counter a few times to pop bubbles. Bake at 350°F for 15–20 min. It's done when the edges are set, the center still jiggles like gelatin, and the middle reads 160°F. Don't wait for it to brown.",
+   "timerMin": 15
+  },
+  {
+   "title": "Cool, then chill",
+   "body": "Cool on the counter for 1 hour. Cover loosely and refrigerate at least 4 hours, until cold and firm all the way through. It will look too soft when it leaves the oven; the chill is what makes it sliceable.",
+   "timerMin": 60
+  },
+  {
+   "title": "Slice",
+   "body": "Run a sharp knife under hot water and wipe it dry before each cut. Top with whipped cream if you like."
   }
  ],
  "yields": "One 9-inch pie, about 8 slices (estimated)",
  "before": [
-  "The filling contains egg and is chilled, not baked. Use a pasteurized egg, or bake the filled pie at 350°F for about 15–20 min until the center reads 160°F, then chill at least 4 hours."
+  "Start at least 6 hours before serving, or make it the day before.",
+  "Mixer is best. A blender or food processor also works if the cream cheese is fully soft: blend in short bursts and tap out the bubbles. By hand works too, with very soft cream cheese and a sturdy whisk; expect about 5 minutes of whisking.",
+  "The family recipe only chills the pie. This version bakes it briefly because the filling has a raw egg. To skip that bake, use a pasteurized egg and expect a softer set; still bake and fully cool the crust, then chill the filled pie overnight.",
+  "Using a store-bought crust? Skip the three crust steps, but still heat the oven to 350°F for the filled pie."
+ ],
+ "equipment": "9-inch pie plate, hand or stand mixer, large bowl, measuring cup, instant-read thermometer",
+ "after": [
+  "Keeps covered in the fridge about 3 days. The crust is crispest in the first day or two."
  ]
 }
