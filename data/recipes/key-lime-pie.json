@@ -5,7 +5,7 @@
  "collection": "family",
  "servings": 1,
  "servingUnit": "pie",
- "time": "~6 hr, ~25 min hands-on (the rest is baking, cooling and chilling)",
+ "time": "~5 hr, ~25 min hands-on (the rest is cooling and chilling)",
  "ingredients": [
   {
    "group": "Homemade graham cracker crust",
@@ -41,7 +41,7 @@
   },
   {
    "title": "Bake the crust",
-   "body": "Bake at 350°F for 8–10 min, until it smells toasty and the edge is slightly darker. If the sides slumped, press them back up with the measuring cup while hot. Cool on the counter for about 15 min while you make the filling. Leave the oven on.",
+   "body": "Bake at 350°F for 8–10 min, until it smells toasty and the edge is slightly darker. If the sides slumped, press them back up with the measuring cup while hot. Cool completely, about 30 min, so it doesn't melt the filling. Turn the oven off, unless you're doing the optional bake.",
    "timerMin": 8
   },
   {
@@ -53,14 +53,12 @@
    "body": "Scrape down the bowl after each one. First, pour in **1 can sweetened condensed milk** slowly, beating on medium-low until smooth, about 1 min. Next, pour in **⅓ cup key lime juice** slowly on low; it will start to thicken. Last, add **1 egg** and mix on low just until it disappears. Overbeating the egg whips in air, which makes the top puff and crack."
   },
   {
-   "title": "Fill and bake",
-   "body": "Pour the filling into the crust and smooth the top. Tap the plate on the counter a few times to pop bubbles. Bake at 350°F for 15–20 min. It's done when the edges are set, the center still jiggles like gelatin, and the middle reads 160°F. Don't wait for it to brown.",
-   "timerMin": 15
+   "title": "Fill the crust",
+   "body": "Pour the filling into the cooled crust and smooth the top. Tap the plate on the counter a few times to pop bubbles. Optional, if your egg isn't pasteurized: bake at 350°F for 15–20 min, until the edges are set, the center still jiggles and the middle reads 160°F, then cool on the counter for 1 hour."
   },
   {
-   "title": "Cool, then chill",
-   "body": "Cool on the counter for 1 hour. Cover loosely and refrigerate at least 4 hours, until cold and firm all the way through. It will look too soft when it leaves the oven; the chill is what makes it sliceable.",
-   "timerMin": 60
+   "title": "Chill",
+   "body": "Cover loosely and refrigerate at least 4 hours, until cold and firm all the way through. Overnight is better. The filling goes in loose; the lime juice and the cold are what set it."
   },
   {
    "title": "Slice",
@@ -69,10 +67,10 @@
  ],
  "yields": "One 9-inch pie, about 8 slices (estimated)",
  "before": [
-  "Start at least 6 hours before serving, or make it the day before.",
+  "Start at least 5 hours before serving, or make it the day before for the firmest slices.",
   "Mixer is best. A blender or food processor also works if the cream cheese is fully soft: blend in short bursts and tap out the bubbles. By hand works too, with very soft cream cheese and a sturdy whisk; expect about 5 minutes of whisking.",
-  "The family recipe only chills the pie. This version bakes it briefly because the filling has a raw egg. To skip that bake, use a pasteurized egg and expect a softer set; still bake and fully cool the crust, then chill the filled pie overnight.",
-  "Using a store-bought crust? Skip the three crust steps, but still heat the oven to 350°F for the filled pie."
+  "The filling is chilled, not baked, so the egg stays raw. Use a pasteurized egg, or do the optional bake in the \"Fill the crust\" step. Lime juice doesn't make a raw egg safe.",
+  "Using a store-bought crust? Skip the three crust steps. You only need the oven for the optional bake."
  ],
  "equipment": "9-inch pie plate, hand or stand mixer, large bowl, measuring cup, instant-read thermometer",
  "after": [
